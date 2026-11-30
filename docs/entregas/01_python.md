@@ -22,6 +22,16 @@ Para el recomendador de ofertas de empleo según el perfil profesional, **Feina 
 
 ## Datos necesarios - ESCO
 
+**ESCO** es un catálogo que relaciona habilidades con ocupaciones, y que se usa para relacionar el perfil de los usuarios con las ofertas de trabajo.
+
+* **Información obtenida:** muestra real de `3043` ocupaciones y `13960` habilidades, con sus `126051` relaciones. Cada uno con columnas distintas para describirlos.
+* **Relación con el uso previsto:** las relaciones permiten elegir que ocupaciones se ajustan a un perfil a partir de sus habilidades, para saber que ofertas mostrarle.
+* **Datos o pasos aún pendientes:** vincular estas relaciones con ofertas de trabajo, que se ajusten a los perfiles.
+
+**Evidencias y código de ESCO:**
+* Notebook de limpieza: `notebooks/01_limpieza_esco.ipynb`
+* Salida en capa Silver: `data/silver/esco/occupation_skill_relations_es_silver.csv`, `data/silver/esco/occupations_es_silver.csv`, `data/silver/esco/skills_es_silver.csv`
+
 # Fichas de fuentes
 
 ## Headcount Labs
@@ -167,6 +177,11 @@ Se ha explorado el conjunto de datos de ofertas de empleo de Feina Activa cargad
 
 ## EDA - ESCO
 
+Se ha analizado el conjunto de datos de relaciones entre ocupaciones y habilidades de ESCO descargado como `csv`, trabajando con tres de los archivos que se consiguen en la descarga. Se encuentran IDs duplicados en ocupaciones y en habilidades, pero `0` filas duplicadas exactas.
+
+* **Cobertura y valores ausentes:** se encuentran valores nulos en `altLabels`, `skillType`, `reuseLevel`, y dos columnas completamente vacías, `scopeNote` y `definition`.
+* **Formatos, rangos y tipos:** se encuentran cadenas de texto con espacios adicionales y fechas.
+
 # Diagnóstico
 
 ## Diagnóstico - Headcount Labs
@@ -182,6 +197,13 @@ El diagnóstico distingue entre problemas técnicos de formato/estructura que co
 ## Diagnóstico - ECYL
 
 ## Diagnóstico - ESCO
+
+* **Columnas vacías o de 1 solo valor:** `scopeNote` y `definition` solo contenian valores nulos, por lo que no aportan información. De la misma forma, `conceptType` y `status` tienen el mismo valor en todos los registros, por lo que tampoco aportan información.
+* **Nomenclatura y tipado:** se nota que la nomenclatura de los nombres de las columnas es *camelCase*.
+* **Texto, duplicados y nulos:** se llega a la conclusión de que los valores ausentes en `skillType` y `reuseLevel` se debe a un error. Los URIs duplicados (IDs) se deben a una modificación del registro, siendo más relevante la última realizada. Se notó que `altLabels` y `hiddenLabels` contenian el mismo tipo de información.
+
+Por otra parte, se comprobó que todas las URI utilizadas en las relaciones tienen correspondencia en los conjuntos de ocupaciones y competencias.
+
 
 # Decisiones de limpieza
 
@@ -199,6 +221,12 @@ Las transformaciones aplicadas en `notebooks/01_limpieza_faina.ipynb` responden 
 
 ## Decisiones de limpieza - ESCO
 
+A continución se resumen las transformaciones aplicadas en `notebooks/01_limpieza_esco.ipynb`
+
+* **Columnas vacías o de 1 solo valor:** `scopeNote` y `definition` solo contenian valores nulos, por lo que no aportan información. De la misma forma, `conceptType` y `status` tienen el mismo valor en todos los registros, por lo que tampoco aportan información. Se decide eliminar estas variables.
+* **Nomenclatura y tipado:** se cambia la nomenclatura *camelCase* de los nombres de las columnas por *snake_case*. 
+* **Texto, duplicados y nulos:** se rellenan valores ausentes en `skillType` y `reuseLevel`, se eliminan registros con URIs duplicados (IDs) y se eliminan espacios sobrantes al principio y final de la variable `description`. También se unifican `altLabels` y `hiddenLabels` en `altLabels` porque contienen el mismo tipo de información.
+
 # Resultados
 
 ## Resultados - Headcount Labs
@@ -214,6 +242,14 @@ El proceso de limpieza y validación en `notebooks/01_limpieza_faina.ipynb` gene
 
 ## Resultados - ESCO
 
+El proceso detallado en `notebooks/01_limpieza_esco.ipynb` genera tres ficheros:
+- `data/silver/esco/occupation_skill_relations_es_silver.csv`, 
+- `data/silver/esco/occupations_es_silver.csv`, 
+- `data/silver/esco/skills_es_silver.csv`.
+
+* **Comparación antes y después:** se reduce minimamente el número de filas al eliminar registros con identificadores duplicados, y se reduce el número de columnas al eliminar aquellas que no aportan información. Se rellenan nulos necesarios y se eliminan espacios sobrantes.
+* **Problemas pendientes o reservados:** se mantienen los nulos de `alt_labels` y los registros con nombres duplicados aunque identificadores distintos.
+
 # Conclusiones
 
 ## Conclusiones - Headcount Labs
@@ -228,3 +264,8 @@ Los datos de Feina Activa en la capa Silver son útiles para el recomendador de 
 ## Conclusiones - ECYL
 
 ## Conclusiones - ESCO
+
+Los datos de ESCO en la capa Silver son útiles como se ha comentado ya, más aun ya limpio de variables que no apotan información y sabiendo que no hay identificadores repetidos.
+
+* **Información que falta y limitaciones:** falta relacionar con ofertas de trabajo real para saber que recomendar a un individuo a partir de su perfil.
+* **Viabilidad y ajustes:** la muestra es viable para continuar con las siguientes fases del proyecto.
