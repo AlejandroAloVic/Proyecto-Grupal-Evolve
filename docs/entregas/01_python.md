@@ -20,6 +20,11 @@ Para el recomendador de ofertas de empleo según el perfil profesional, **Feina 
 
 ## Datos necesarios - ECYL
 
+**ECYL** es un portal de empleo público que contiene las ofertas de trabajo de la comunidad de Castilla y León.
+
+* **Información obtenida:** Muestra real de `1089` ofertas. Con diferentes columnas que nos dan información de dicha oferta.
+
+
 ## Datos necesarios - ESCO
 
 **ESCO** es un catálogo que relaciona habilidades con ocupaciones, y que se usa para relacionar el perfil de los usuarios con las ofertas de trabajo.
@@ -175,6 +180,11 @@ Se ha explorado el conjunto de datos de ofertas de empleo de Feina Activa cargad
 
 ## EDA - ECYL
 
+Se ha analizado el conjunto de datos del dataset de ECYL utilizandolo como API. Se encuentran algunas columnas que están vacías o casi vacías. 
+
+* **Cobertura y valores ausentes:** Las columnas `gaográfico` y `documentos asociados` están completamente vacías (`1089 nulos`). La columna `provincia_alternativa` está casi vacía (`1027 nulos`). Luego hay algunos valores vacíos en las columnas de localidad y las de puntos geográficos (`93 nulos`).
+* **Formatos, rangos y tipos:** Principalmente se encuentran cadenas de texto pero hay algunas columnas que son numericas float.
+
 ## EDA - ESCO
 
 Se ha analizado el conjunto de datos de relaciones entre ocupaciones y habilidades de ESCO descargado como `csv`, trabajando con tres de los archivos que se consiguen en la descarga. Se encuentran IDs duplicados en ocupaciones y en habilidades, pero `0` filas duplicadas exactas.
@@ -219,6 +229,12 @@ Las transformaciones aplicadas en `notebooks/01_limpieza_faina.ipynb` responden 
 
 ## Decisiones de limpieza - ECYL
 
+Las transformaciones aplicadas en `notebooks/01_limpieza_ecyl.ipynb` responden a los problemas diagnosticados y preservan la fidelidad de los datos en Silver:
+
+* **Eliminacion de columnas sin información:** Se eliminaron las columnas de `documentos_asociados` y `geografico` al no contener valores.
+* **Eliminación de valores nulos:** 
+* **Estandarización de columnas y tipos:** Las columnas como `fecha_publicacion` y `actualizaciónmetadatos` se transforman a tipo `datetime`.
+
 ## Decisiones de limpieza - ESCO
 
 A continución se resumen las transformaciones aplicadas en `notebooks/01_limpieza_esco.ipynb`
@@ -239,6 +255,12 @@ El proceso de limpieza y validación en `notebooks/01_limpieza_faina.ipynb` gene
 * **Problemas pendientes o reservados:** se mantienen intactos los nulos reales de origen (`studies` con `4.090`, `requirements` con `1.601`, `salary_min` con `1.173`, `salary_max` con `1.160`, `experience` con `366`, `company` con `23`, `postcode` con `3` y `city` con `2`), así como la variabilidad de redacción o idioma (incluido el catalán) en textos libres, para tratarlos en fases posteriores o en la capa Gold.
 
 ## Resultados - ECYL
+
+El proceso detallado en `notebooks/01_limpieza_ecyl.ipynb` genera un fichero:
+- `data\silver\ECYL\ofertas_limpias.csv`
+
+* **Comparación antes y después:** las filas de los registros se mantienen igual ya que no hay ofertas duplicadas. 
+* **Problemas pendientes o reservados:** 
 
 ## Resultados - ESCO
 
@@ -262,6 +284,11 @@ Los datos de Feina Activa en la capa Silver son útiles para el recomendador de 
 * **Viabilidad y ajustes:** la muestra resulta viable para continuar hacia las siguientes fases del proyecto (cruce con ESCO y trabajo posterior en SQL / capa Gold), condicionado a verificar expresamente las condiciones legales de reutilización/publicación del feed utilizado y a ajustar el alcance o las fuentes si alguna restricción o el avance de las demás fuentes así lo aconseja.
 
 ## Conclusiones - ECYL
+
+Esta base de datos tiene variables que son potencialmente interesantes para el proyecto pero le faltan otras variables que son necesarias como la experiencia requerida, titulación necesaria, salario y otros valores. Además de que tiene pocos registros en comparación. Puede servir una base de datos de apoyo si nosquedamos cortos de valores.
+
+* **Información que falta y limitaciones:** Faltan datos que son importantes para poder hacer recomendaciones a un usuario. Salario, estudios, horario, modalidad del trabajo, etc.
+* **Viabilidad y ajustes:** La muestra es poco viable comparandola con las otras bases de datos del proyecto. Posible uso de apoyo si fuese completamente necesario.
 
 ## Conclusiones - ESCO
 
