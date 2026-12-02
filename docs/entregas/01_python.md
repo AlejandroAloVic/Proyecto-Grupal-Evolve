@@ -29,9 +29,9 @@ Para el recomendador de ofertas de empleo según el perfil profesional, **Feina 
 
 **ESCO** es un catálogo que relaciona habilidades con ocupaciones, y que se usa para relacionar el perfil de los usuarios con las ofertas de trabajo.
 
-* **Información obtenida:** muestra real de `3043` ocupaciones y `13960` habilidades, con sus `126051` relaciones. Cada uno con columnas distintas para describirlos.
+* **Información obtenida:** muestra original de `3.043` ocupaciones y `13.960` competencias, con `126.051` relaciones entre ellas. Tras la limpieza en la capa Silver, se obtienen `3.039` ocupaciones, `13.939` competencias y `126.051` relaciones. Los conjuntos contienen información descriptiva de las ocupaciones y competencias, así como las asociaciones entre ambas.
 * **Relación con el uso previsto:** las relaciones permiten elegir que ocupaciones se ajustan a un perfil a partir de sus habilidades, para saber que ofertas mostrarle.
-* **Datos o pasos aún pendientes:** vincular estas relaciones con ofertas de trabajo, que se ajusten a los perfiles.
+* **Datos o pasos aún pendientes:** vincular estas relaciones con ofertas de trabajo, que se ajusten a los perfiles. Eliminar columnas que no aportan información y registros sin relaciones.
 
 **Evidencias y código de ESCO:**
 * Notebook de limpieza: `notebooks/01_limpieza_esco.ipynb`
@@ -140,24 +140,26 @@ Como su finalidad es proporcionar una clasificación estructurada y relativament
 
 ### Granularidad y variables. 
 
-La fuente está organizada en tres conjuntos de datos con diferentes niveles de detalle:
+La fuente está organizada en tres conjuntos de datos con diferentes niveles de detalle. Se usan los nombres en `snake_case` que han quedado en el fichero procesado en Silver:
 
 - Ocupaciones (`occupations_es.csv`). Cada fila representa un concepto de ocupación. Entre sus variables principales se encuentran:
     - concept_uri: identificador URI de la ocupación.
     - preferred_label: denominación principal de la ocupación. 
-    - alt_labels: denominaciones alternativas. 
+    - alt_labels y hidden_labels: denominaciones alternativas. 
     - description: descripción de la ocupación. 
     - isco_group: grupo ocupacional según la clasificación ISCO. 
     - regulated_profession_note: información sobre si se trata de una profesión regulada. 
     - code y nace_code: códigos relacionados con la clasificación ocupacional y las actividades económicas. 
+    - modified_date: fecha de modificación del registro.
 
 - Competencias (`skills_es.csv`). Cada fila representa un concepto de competencia o conocimiento. Entre sus variables principales se encuentran: 
     - concept_uri: identificador URI de la competencia. 
     - preferred_label: denominación principal. 
-    - alt_labels: denominaciones alternativas. 
+    - alt_labels y hidden_labels: denominaciones alternativas. 
     - description: descripción del concepto. 
     - skill_type: tipo de concepto. 
     - reuse_level: nivel de reutilización o ámbito de aplicación. 
+    - modified_date: fecha de modificación del registro.
 
 - Relaciones entre ocupaciones y competencias (`occupationSkillRelations_es.csv`). Cada fila representa una relación entre una ocupación y una competencia. Sus variables principales son:
     - occupation_uri: URI de la ocupación relacionada. 
@@ -187,10 +189,11 @@ Se ha analizado el conjunto de datos del dataset de ECYL utilizandolo como API. 
 
 ## EDA - ESCO
 
-Se ha analizado el conjunto de datos de relaciones entre ocupaciones y habilidades de ESCO descargado como `csv`, trabajando con tres de los archivos que se consiguen en la descarga. Se encuentran IDs duplicados en ocupaciones y en habilidades, pero `0` filas duplicadas exactas.
+Se ha analizado la clasificación ESCO descargada en formato CSV, trabajando con tres de los archivos disponibles. Los conjuntos originales contienen `3.043` ocupaciones, `13.960` competencias y `126.051` relaciones. Se detectan URI duplicadas en los conjuntos de ocupaciones y competencias, aunque no existen filas duplicadas exactas.
 
-* **Cobertura y valores ausentes:** se encuentran valores nulos en `altLabels`, `skillType`, `reuseLevel`, y dos columnas completamente vacías, `scopeNote` y `definition`.
-* **Formatos, rangos y tipos:** se encuentran cadenas de texto con espacios adicionales y fechas.
+* **Cobertura y valores ausentes:** se encuentran valores nulos en `altLabels`, `hiddenLabels`, `skillType` y `reuseLevel`. Además, las columnas `scopeNote` y `definition` están completamente vacías en los conjuntos de ocupaciones y competencias. Se identifican también cinco registros de competencias sin información en `skillType` y `reuseLevel`, y 59 relaciones sin información en `skillType`.
+* **Formatos, rangos y tipos:** se encuentran cadenas de texto con espacios adicionales al principio o al final, nombres de columnas en formato *camelCase* y fechas en `modifiedDate`. También se detectan columnas con valores constantes, como `conceptType` y `status`.
+* **Relaciones entre conjuntos:** se comprueba que las URI utilizadas en las relaciones tienen correspondencia en los conjuntos de ocupaciones y competencias.
 
 # Diagnóstico
 
@@ -208,11 +211,10 @@ El diagnóstico distingue entre problemas técnicos de formato/estructura que co
 
 ## Diagnóstico - ESCO
 
-* **Columnas vacías o de 1 solo valor:** `scopeNote` y `definition` solo contenian valores nulos, por lo que no aportan información. De la misma forma, `conceptType` y `status` tienen el mismo valor en todos los registros, por lo que tampoco aportan información.
-* **Nomenclatura y tipado:** se nota que la nomenclatura de los nombres de las columnas es *camelCase*.
-* **Texto, duplicados y nulos:** se llega a la conclusión de que los valores ausentes en `skillType` y `reuseLevel` se debe a un error. Los URIs duplicados (IDs) se deben a una modificación del registro, siendo más relevante la última realizada. Se notó que `altLabels` y `hiddenLabels` contenian el mismo tipo de información.
-
-Por otra parte, se comprobó que todas las URI utilizadas en las relaciones tienen correspondencia en los conjuntos de ocupaciones y competencias.
+* **Columnas vacías o de un solo valor:** `scopeNote` y `definition` contienen únicamente valores nulos. Por otra parte, `conceptType` y `status` presentan el mismo valor en todos los registros. Aunque estas variables no aportan información relevante, se conservarán en la capa Silver y se valorará su eliminación al generar la capa Gold.
+* **Nomenclatura y tipado:** los nombres originales de las columnas utilizan formato *camelCase*. Además, las fechas de `modifiedDate` requieren una conversión a un tipo de dato adecuado.
+* **Texto, duplicados y nulos:** se detectan espacios sobrantes en algunos campos de texto. Los URI duplicados se deben a distintas versiones de un mismo concepto, por lo que se considera más relevante conservar el registro con la fecha de modificación más reciente. Los valores ausentes de `skillType` y `reuseLevel` en cinco competencias se mantendrán identificados mediante el valor «no proporcionado», en lugar de imputar valores estimados. También se observa que `altLabels` y `hiddenLabels` contienen información del mismo tipo, aunque su combinación se reserva para la capa Gold.
+* **Relaciones entre conjuntos:** se comprueba que todas las URI utilizadas en las relaciones tienen correspondencia en los conjuntos de ocupaciones y competencias.
 
 
 # Decisiones de limpieza
@@ -237,11 +239,15 @@ Las transformaciones aplicadas en `notebooks/01_limpieza_ecyl.ipynb` responden a
 
 ## Decisiones de limpieza - ESCO
 
-A continución se resumen las transformaciones aplicadas en `notebooks/01_limpieza_esco.ipynb`
+A continuación se resumen las transformaciones aplicadas en `notebooks/01_limpieza_esco.ipynb`:
 
-* **Columnas vacías o de 1 solo valor:** `scopeNote` y `definition` solo contenian valores nulos, por lo que no aportan información. De la misma forma, `conceptType` y `status` tienen el mismo valor en todos los registros, por lo que tampoco aportan información. Se decide eliminar estas variables.
-* **Nomenclatura y tipado:** se cambia la nomenclatura *camelCase* de los nombres de las columnas por *snake_case*. 
-* **Texto, duplicados y nulos:** se rellenan valores ausentes en `skillType` y `reuseLevel`, se eliminan registros con URIs duplicados (IDs) y se eliminan espacios sobrantes al principio y final de la variable `description`. También se unifican `altLabels` y `hiddenLabels` en `altLabels` porque contienen el mismo tipo de información.
+* **Nomenclatura y tipado:** se cambia la nomenclatura *camelCase* de los nombres de las columnas por *snake_case*. También se convierten las fechas de `modifiedDate` a un tipo datetime y se adaptan determinadas variables al tipo categórico (`category`).
+* **Texto:** se eliminan los espacios sobrantes al principio y al final de los campos de texto seleccionados, evitando modificar el contenido de las descripciones.
+* **Duplicados:** se eliminan los registros con URI duplicadas, conservando la versión con la fecha de modificación más reciente.
+* **Valores ausentes:** los valores ausentes de `skillType` y `reuseLevel` en cinco competencias se sustituyen por «no proporcionado», sin realizar imputaciones basadas en otros registros. Por otra parte, los valores ausentes de `skillType` en las relaciones se recuperan a partir del conjunto de competencias, utilizando `skillUri` como clave.
+* **Conservación de variables:** se mantienen las columnas originales, incluidas las que están completamente vacías o contienen un único valor. Su posible eliminación se reserva para la transformación a la capa Gold.
+
+La eliminación de competencias sin relaciones y la combinación de `altLabels` y `hiddenLabels` también se reservan para la fase de transformación a Gold.
 
 # Resultados
 
@@ -265,12 +271,13 @@ El proceso detallado en `notebooks/01_limpieza_ecyl.ipynb` genera un fichero:
 ## Resultados - ESCO
 
 El proceso detallado en `notebooks/01_limpieza_esco.ipynb` genera tres ficheros:
-- `data/silver/esco/occupation_skill_relations_es_silver.csv`, 
-- `data/silver/esco/occupations_es_silver.csv`, 
-- `data/silver/esco/skills_es_silver.csv`.
 
-* **Comparación antes y después:** se reduce minimamente el número de filas al eliminar registros con identificadores duplicados, y se reduce el número de columnas al eliminar aquellas que no aportan información. Se rellenan nulos necesarios y se eliminan espacios sobrantes.
-* **Problemas pendientes o reservados:** se mantienen los nulos de `alt_labels` y los registros con nombres duplicados aunque identificadores distintos.
+- `data/silver/esco/occupation_skill_relations_es_silver.csv`
+- `data/silver/esco/occupations_es_silver.csv`
+- `data/silver/esco/skills_es_silver.csv`
+
+* **Comparación antes y después:** se pasa de `3.043` a `3.039` registros en ocupaciones y de `13.960` a `13.939` en competencias, como consecuencia de eliminar las URI duplicadas y conservar la versión más reciente de cada concepto. El número de relaciones se mantiene en `126.051`. Se conservan las columnas originales, aunque sus nombres se normalizan a formato `snake_case`. También se convierten las fechas, se adaptan los tipos de datos seleccionados, se eliminan espacios sobrantes y se tratan los valores ausentes según los criterios establecidos.
+* **Problemas pendientes o reservados:** se mantienen los valores ausentes de `alt_labels` y `hidden_labels`, así como las columnas vacías o constantes. También se conservan las competencias sin relaciones. Estas cuestiones se abordarán en la transformación a Gold.
 
 # Conclusiones
 
@@ -292,7 +299,7 @@ Esta base de datos tiene variables que son potencialmente interesantes para el p
 
 ## Conclusiones - ESCO
 
-Los datos de ESCO en la capa Silver son útiles como se ha comentado ya, más aun ya limpio de variables que no apotan información y sabiendo que no hay identificadores repetidos.
+Los datos de ESCO en la capa Silver son útiles para el proyecto, ya que proporcionan una clasificación estructurada de ocupaciones y competencias, junto con las relaciones entre ambas. El proceso de limpieza permite disponer de identificadores únicos, nombres de columnas estandarizados y tipos de datos adecuados, manteniendo las variables originales para su posible utilización en fases posteriores.
 
-* **Información que falta y limitaciones:** falta relacionar con ofertas de trabajo real para saber que recomendar a un individuo a partir de su perfil.
-* **Viabilidad y ajustes:** la muestra es viable para continuar con las siguientes fases del proyecto.
+* **Información que falta y limitaciones:** falta relacionar las ocupaciones y competencias de ESCO con las ofertas de empleo reales para poder recomendar vacantes a los usuarios a partir de sus perfiles profesionales. 
+* **Viabilidad y ajustes:** la fuente resulta viable para continuar con las siguientes fases del proyecto. Será necesario completar su integración con las ofertas de empleo y realizar las transformaciones previstas en la capa Gold.

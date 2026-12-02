@@ -26,16 +26,22 @@ Los ficheros necesarios son:
 Cada registro representa una ocupación de la clasificación ESCO. Variables principales: 
 
 | Variable | Descripción | 
-|---|---| 
+|---|---|
+| `concept_type` | Tipo de concepto. | 
 | `concept_uri` | Identificador URI único de la ocupación. | 
-| `preferred_label` | Denominación principal de la ocupación. | 
-| `alt_labels` | Denominaciones alternativas de la ocupación. | 
-| `description` | Descripción de la ocupación. | 
 | `isco_group` | Grupo ocupacional según la clasificación ISCO. | 
+| `preferred_label` | Denominación principal de la ocupación. | 
+| `alt_labels` | Denominaciones alternativas de la ocupación. |
+| `hidden_labels` | Más denominaciones alternativas. | 
+| `status` | Si se encuentra publicado o no. |
+| `modified_date` | Fecha en que se modifica el registro. |
 | `regulated_profession_note` | Información sobre la regulación de la profesión. | 
+| `scope_note` | Columna vacía. |
+| `definition` | Columna vacía. |
+| `in_scheme` | Esquema de clasificación al que pertenece el concepto. | 
+| `description` | Descripción de la ocupación. | 
 | `code` | Código asociado a la ocupación. | 
 | `nace_code` | Código o códigos de actividades económicas relacionados. | 
-| `in_scheme` | Esquema de clasificación al que pertenece el concepto. | 
 
 #### Habilidades (`skills_es.csv`) 
 
@@ -43,13 +49,19 @@ Cada registro representa una competencia o conocimiento de la clasificación ESC
 
 | Variable | Descripción | 
 |---|---| 
+| `concept_type` | Tipo de concepto. | 
 | `concept_uri` | Identificador URI único de la competencia. | 
-| `preferred_label` | Denominación principal de la competencia. | 
-| `alt_labels` | Denominaciones alternativas. | 
-| `description` | Descripción de la competencia. | 
 | `skill_type` | Tipo de concepto: competencia o conocimiento. | 
 | `reuse_level` | Nivel de reutilización o ámbito de aplicación de la competencia. | 
+| `preferred_label` | Denominación principal de la competencia. | 
+| `alt_labels` | Denominaciones alternativas. | 
+| `hidden_labels` | Más denominaciones alternativas. | 
+| `status` | Si se encuentra publicado o no. |
+| `modified_date` | Fecha en que se modifica el registro. |
+| `scope_note` | Columna vacía. |
+| `definition` | Columna vacía. |
 | `in_scheme` | Esquema de clasificación al que pertenece el concepto. | 
+| `description` | Descripción de la competencia. | 
 
 #### Relaciones entre ocupaciones y habilidades (`occupationSkillRelations_es.csv`) 
 
@@ -139,7 +151,7 @@ Este proyecto utiliza información procedente del portal de empleo **Feina Activ
 
 El fichero almacenado en `data/silver/feina_activa/offers_feina_activa_silver.csv` constituye una versión procesada y estandarizada de los datos originales mediante operaciones de limpieza, tipado y validación realizadas en este proyecto, conservando los nulos reales y sin alteraciones destructivas en Silver.
 
-Los datos originales se conservan sin modificaciones en `data/raw/feina_activa/`.S
+Los datos originales se conservan sin modificaciones en `data/raw/feina_activa/`.
 
 ### Fuente ECYL
 
