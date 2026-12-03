@@ -167,7 +167,7 @@ Este caso tiene varias opciones para obtener los datos:
 
 1. Pulsar en el botón de exportar los datos.
 2. Descargar los datos en el formato que queramos usar: CSV, Excel o JSON.
-3. Guaradrlos en `data/raw/ECYL/`.
+3. Guardarlos en `data/raw/ECYL/`.
 
 *Caso 2: Mediante API*
 
@@ -181,25 +181,35 @@ Cada registro representa una oferta de empleo publicada en el lote analizado (`1
 
 | Variable | Descripción |
 |---|---|
-|Título|Nombre de la oferta de empleo|
-|Provincia|Nombre de la provincia donde se va a realizar el empleo|
-|Fecha publicación|Fecha en la que se publicó la oferta|
-|Descripción|Texto explicativo sobre el empleo anunciado|
-|Provincia alternativa|Nombre de otra provincia donde se podrá realizar el empleo|
-|Fuente Contenido|Lugar donde está publicada la oferta de empleo|
-|ID Localidad|Código de identificación del municipio donde se realiza el trabajo|
-|Localidad|Nombre del municipio donde se realiza el trabajo|
-|Código provincia|Número asignado a cada provincia|
-|Documentos asociados|Archivos asociados a la oferta de trabajo|
-|Identificador|Código que identifica la oferta de empleo|
-|Actualización de metadatos|Fecha en la que se actualizó la oferta de empleo|
-|Enlace al contenido|Dirección url de la oferta|
-|Punto geográfico|Coordenadas geográficas del trabajo|
+|titulo|Nombre de la oferta de empleo|
+|provincia|Nombre de la provincia donde se va a realizar el empleo|
+|fecha_publicación|Fecha en la que se publicó la oferta|
+|descripción|Texto explicativo sobre el empleo anunciado|
+|provincia_alternativa|Nombre de otra provincia donde se podrá realizar el empleo|
+|fuente_contenido|Lugar de donde proviene la publición de la oferta de empleo|
+|localidad_asset|Código de identificación del municipio donde se realiza el trabajo|
+|localidad_asset0|Nombre del municipio donde se realiza el trabajo|
+|localidad_asset2|Código de identificación de la provincia donde se encuentra la localidad|
+|documentos_asociados|Archivos asociados a la oferta de trabajo|
+|identificador|Código que identifica la oferta de empleo|
+|actualizacionmetadatos|Fecha en la que se actualizaron los metadatos de la oferta de empleo|
+|enlace_al_contenido|Dirección url de la oferta|
+|geografico.lon|Coordenada geográfica de longitud donde se encuentra el trabajo|
+|geografico.lat|Coordenada geográfica de latitud donde se encuentra el trabajo|
+|geografico|Coordenada geográfica completa donde se encuentra el trabajo|
 
 ### Proceso de limpieza y generación de los datos
+
+El proceso de limpieza y validación se encuentra documentado en el notebook: `notebooks/01_limpieza_faina.ipynb`. Para generar el fichero limpio:
+
+1. Abrir el notebook `01_limpieza_ecyl.ipynb`.
+2. Ejecutar las celdas en orden, desde la carga y exploración inicial hasta la validación y exportación de resultados.
+3. El fichero procesado se guardará en `data/silver/ECYL/ofertas_limpias.csv`.
 
 ### Atribución y trazabilidad de los datos
 
 Este proyecto utiliza información procedente del portal de empleo **ECYL** (**Portal de empleo de Castilla y León**).
+
+El fichero almacenado en `data/silver/ECYL/ofertas_limpias.csv` constituye una versión procesada y estandarizada de los datos originales mediante operaciones de limpieza, tipado y validación realizadas en este proyecto, conservando los nulos reales y sin alteraciones destructivas en Silver.
 
 Los datos originales se conservan sin modificaciones en `data/raw/ECYL/`.

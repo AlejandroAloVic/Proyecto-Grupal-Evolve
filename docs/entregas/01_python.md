@@ -22,8 +22,14 @@ Para el recomendador de ofertas de empleo según el perfil profesional, **Feina 
 
 **ECYL** es un portal de empleo público que contiene las ofertas de trabajo de la comunidad de Castilla y León.
 
-* **Información obtenida:** Muestra real de `1089` ofertas. Con diferentes columnas que nos dan información de dicha oferta.
+* **Información obtenida:** Muestra real de `1140` ofertas el 03/12/2026. Con 16 columnas diferentes que nos dan información de dicha oferta.
+* **Relación con el uso previsto:** Los datos que ofrece el dataset pueden servir para recomendar trabajos por posición geográfica. Cercanía al usuario o preferencia por el lugar donde trabajar. Se podría usar el título y la descripción para sacar contexto y recomendar el trabajo por el sector al que pertenece.
+* **Datos o pasos aún pendientes:** Vincular los datos geográficos con la preferencia del ususario y obtener datos claves de los titulos y la descripcion para poder realizar recomendaciones.
 
+**Evidencias y código de ECYL:**
+* Notebook de EDA: `notebooks/01_eda_ecyl.ipynb`
+* Notebook de limpieza: `notebooks/01_limpieza_ecyl.ipynb`
+* Salida en capa Silver: `data/silver/ECYL/ofertas_limpias.csv`
 
 ## Datos necesarios - ESCO
 
@@ -93,6 +99,20 @@ Cada fila representa una oferta de empleo individual (`4.890` registros iniciale
 Al combinar Feina Activa (ofertas concretas por puesto y ubicación) con ESCO (clasificación jerárquica de ocupaciones y competencias), los niveles de detalle no son idénticos de entrada: Feina Activa aporta vacantes reales en texto/campos de oferta, mientras que ESCO aporta conceptos normalizados y relaciones ocupación-competencia, por lo que su vinculación requiere mapeo o correspondencia en fases posteriores del proyecto.
 
 ## ECYL
+
+### Origen y acceso
+
+**Proveedor y responsable**: ECYL es el portal de empleo público del gobierno de la comunidad de Castilla y León. Gestionado por la Consejería de Industria, Comercio y Empleo.
+
+**Enlace de acceso:** https://empleo.jcyl.es/web/es/empleo-castilla-leon.html
+
+**Método de obtención:** Obtención mediante API y guardado de la respuesta en formato JSON en `data/raw/ECYL/`. También se ha guardado una muestra en csv.
+
+**Pasos y requisitos de acceso**: Se accede al portal de analisis de datos abiertos `https://datosabiertos.jcyl.es/web/es/datos-abiertos-castilla-leon.html` desde allí se busca el dataset de ofertas de empleo. Cuando se encuentra se baja y se pincha en el enlace de Portal de análisis de datos abiertos de la Junta de Castilla y León. Se pincha en el botón de arriba a la derecha que pone acceder a la consola de API. Alli obtenemos el enlace para poder utilizar la API.
+
+### Condiciones de uso
+
+**Evidencia de las condiciones de uso**:  https://datosabiertos.jcyl.es/web/es/catalogo-datos/terminos.html
 
 ## ESCO
 

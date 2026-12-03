@@ -1,5 +1,5 @@
 {
-  "total_count": 1120,
+  "total_count": 1140,
   "results": [
     {
       "titulo": "COCINEROS, EN GENERAL",
@@ -1412,25 +1412,6 @@
       }
     },
     {
-      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
-      "provincia": "León",
-      "fecha_publicacion": "2026-09-10",
-      "descripcion": "<p>N.º OFERTA 19264 CINCO PUESTOS DE AUXILIAR DE ENFERMERIA para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa, turno rotativo. PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394080\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297794667",
-      "localidad_asset0": "Cacabelos",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285677884992",
-      "actualizacionmetadatos": "2026-09-10",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677884992/Empleo",
-      "geografico": {
-        "lon": -6.725914,
-        "lat": 42.598667
-      }
-    },
-    {
       "titulo": "PEONES GANADEROS, EN GENERAL",
       "provincia": "Zamora",
       "fecha_publicacion": "2026-09-10",
@@ -1634,25 +1615,6 @@
       "geografico": {
         "lon": -3.70205869083,
         "lat": 42.3408235575
-      }
-    },
-    {
-      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-09-01",
-      "descripcion": "<p>Oferta 18585 de fisioterapeuta para residencia de mayores en León Contrato indefinido, jornada completa Se requiere diplomatura o grado en fisioterapia Interesados/as ponerse en contacto con la oficina de empleo Serna.Tf.987215200</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=393401\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297860755",
-      "localidad_asset0": "León",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285675225037",
-      "actualizacionmetadatos": "2026-09-01",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285675225037/Empleo",
-      "geografico": {
-        "lon": -5.5670958,
-        "lat": 42.59873
       }
     },
     {
@@ -4796,589 +4758,6 @@
       }
     },
     {
-      "titulo": "PEONES DE LA INDUSTRIA MANUFACTURERA, EN GENERAL",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-26",
-      "descripcion": "<p>OPERARIO DE PRODUCCIÓN Y ALMACENERO.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399188\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469259367",
-      "localidad_asset0": "Iscar",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285701909327",
-      "actualizacionmetadatos": "2026-11-26",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285701909327/Empleo",
-      "geografico": {
-        "lon": -4.532956,
-        "lat": 41.36359
-      }
-    },
-    {
-      "titulo": "MAESTROS DE EDUCACIÓN PRIMARIA, EN GENERAL",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-26",
-      "descripcion": "<p>MAESTROS DE EDUCACION PRIMARIA EN BUENAVISTA DE VALDAVIA Las Funciones y Tareas a Desempeñar son: - Organización y supervisión de actividades.  - Impartición talleres y realización de actividades. - Dinamización del grupo de alumnos menores en riesgo de exclusión social.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399152\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298067132",
-      "localidad_asset0": "Buenavista de Valdavia",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285701815516",
-      "actualizacionmetadatos": "2026-11-26",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285701815516/Empleo",
-      "geografico": {
-        "lon": -4.613403,
-        "lat": 42.636326
-      }
-    },
-    {
-      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
-      "provincia": "Salamanca",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398998\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298211879",
-      "localidad_asset0": "Cantalpino",
-      "localidad_asset2": 37,
-      "documentos_asociados": null,
-      "identificador": "1285702064581",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702064581/Empleo",
-      "geografico": {
-        "lon": -5.329858,
-        "lat": 41.053616
-      }
-    },
-    {
-      "titulo": "MECÁNICOS DE MANTENIMIENTO DE EDIFICIOS Y EQUIPAMIENTOS URBANOS",
-      "provincia": "Segovia",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399015\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298563848",
-      "localidad_asset0": "Segovia",
-      "localidad_asset2": 40,
-      "documentos_asociados": null,
-      "identificador": "1285702092584",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702092584/Empleo",
-      "geografico": {
-        "lon": -4.1130023,
-        "lat": 40.94356
-      }
-    },
-    {
-      "titulo": "Operario/a de servicios múltiples para Ayto. de Torrecaballeros (Segovia)",
-      "provincia": "Segovia",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p><strong>Convoca:</strong> Ayuntamiento de Torrecaballeros</p> <p><strong>Cuerpo:</strong> OPERARIO/A DE SERVICIOS MÚLTIPLES</p> <p><strong>Plazas:</strong> 1 + Bolsa de empleo</p> <p><strong>Acceso</strong>: Concurso</p> <p><strong>Titulación</strong>: Certificado escolaridad o equivalente (dato meramente informativo, consulte las bases para mayor seguridad)</p> <p><strong>Plazo: </strong>04 de diciembre de 2026</p> <p><strong>Observaciones:</strong> Permiso de conducir</p><p><strong>Información obtenida de: </strong>Empleo público. BOP Segovia 27/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://torrecaballeros.sedelectronica.es/preview-document/e9058eae-5b78-4d08-ba27-53bb9207c517/\" target=\"_blank\">Consulte convocatoria</a></li><li><a href=\"https://www.dipsegovia.es/documents/39512/16853606-693d-4349-be20-f175750cec61\" target=\"_blank\">Consulte BOP</a></li></ul></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "Organismo oficial",
-      "localidad_asset": "1179298569184",
-      "localidad_asset0": "Torrecaballeros",
-      "localidad_asset2": 40,
-      "documentos_asociados": null,
-      "identificador": "1285702225119",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702225119/Empleo",
-      "geografico": {
-        "lon": -4.0222955,
-        "lat": 40.995888
-      }
-    },
-    {
-      "titulo": "Técnico Especialista de Laboratorio Microscopía Electrónica (Valladolid)",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p><strong>Convoca: </strong>Universidad de Valladolid</p> <p><strong>Cuerpo: </strong>TÉCNICO/A ESPECIALISTA DE LABORATORIO MICROSCOPÍA ELECTRÓNICA</p> <p><strong>Plazas: </strong>Bolsa de Empleo</p> <p><strong>Acceso: </strong>Concurso-Oposición</p> <p><strong>Titulación: </strong>Bachiller, Técnico Superior o equivalente</p> <p><strong>Plazo: </strong>10 de diciembre 2026</p><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 27/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-23.pdf\" target=\"_blank\">Consulte convocatoria y plazo BOCYL</a></li></ul></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "Organismo oficial",
-      "localidad_asset": "1179469311668",
-      "localidad_asset0": "Valladolid",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285702277053",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702277053/Empleo",
-      "geografico": {
-        "lon": -4.724532,
-        "lat": 41.652252
-      }
-    },
-    {
-      "titulo": "CAMAREROS, EN GENERAL",
-      "provincia": "Ávila",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399066\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297189062",
-      "localidad_asset0": "Aldehuela (La)",
-      "localidad_asset2": 5,
-      "documentos_asociados": null,
-      "identificador": "1285702313456",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702313456/Empleo",
-      "geografico": {
-        "lon": -5.40966710781,
-        "lat": 40.4106418799
-      }
-    },
-    {
-      "titulo": "EMPLEADOS ADMINISTRATIVOS, EN GENERAL",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>GESTION CONTABLE, FINANCIERA, DE RECURSOS HUMANOS Y TAREAS DE ADMINISTRACION EN GENERAL</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399258\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469304082",
-      "localidad_asset0": "Tordehumos",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285702280110",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702280110/Empleo",
-      "geografico": {
-        "lon": -5.15924061835,
-        "lat": 41.8148031501
-      }
-    },
-    {
-      "titulo": "ENCARGADOS DE OBRA CIVIL, EN GENERAL",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-20",
-      "descripcion": "<p>Se necesita un Encargado de Obra, especialización Obra Civil, para incorporación inmediata. Vehículo Propio Formación en PRL de su puesto de trabajo. Formacion demostrable en su puesto de trabajo</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398873\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297429124",
-      "localidad_asset0": "Aranda de Duero",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285699836806",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285699836806/Empleo",
-      "geografico": {
-        "lon": -3.68877,
-        "lat": 41.67027
-      }
-    },
-    {
-      "titulo": "ASISTENTES DOMICILIARIOS",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-10-28",
-      "descripcion": "<p>Oferta Núm. 22448 AUXILIAR DE AYUDA A DOMICILIO para Moreruela de Tábara (Zamora). Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Atención a usuarios/as en su domicilio. CONDICIONES LABORALES: Contrato Indefinido. Jornada parcial de 16 horas y media semanales. REQUISITOS: Se valorará formación Sociosanitaria.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=397264\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469400813",
-      "localidad_asset0": "Moreruela de Tábara",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285693772631",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285693772631/Empleo",
-      "geografico": {
-        "lon": -5.867853,
-        "lat": 41.79734
-      }
-    },
-    {
-      "titulo": "ELECTROMECÁNICOS DE MANTENIMIENTO INDUSTRIAL (MANTENIMIENTO Y REPARACIÓN GENERAL)",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>REPARACIÓN DE MAQUINARIA DE OBRA PÚBLICA. MANTENIMIENTO DE MAQUINARIA DE OBRA PÚBLICA. MANTENIMIENTO CORRECTIVO Y PREVENTIVO. - Revisión y reparaciones de todo tipo de maquinaria en taller. - Limpieza y puesta a punto de maquinaria. - Cambios de filtros. - Cambios de aceite. - Engrasado de máquinas. - Reparación de motores. - Reparación de servotransmisión.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399245\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297729243",
-      "localidad_asset0": "Villariezo",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702237931",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702237931/Empleo",
-      "geografico": {
-        "lon": -3.73238778681,
-        "lat": 42.2696563188
-      }
-    },
-    {
-      "titulo": "CONDUCTORES-OPERADORES DE MAQUINARIA AGRÍCOLA CON MOTOR, EN GENERAL",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-09-22",
-      "descripcion": "<p>Oferta Núm 20110 de TÉCNICO AGRÍCOLA para ZAMORA. Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Conducir y manejar maquinaria agrícola para tratamientos fitosanitarios, revisar equipos, preparar mezclas. Realizar mantenimiento y revisión de maquinaria y equipos. Asesorar al cliente sobre manejo de los productos. Cumplir normas riesgos laborales. CONDICIONES: Contrato indefinido a jornada completa. Disponibilidad para desplazarse entre centros de trabajo. REQUISITOS: Ingeniero Técnico Agrícola o similar, Ingeniero Agrónomo o similar. Técnico Superior FP (Familia Agraria). Permiso de conducir. Carné de carretillero. Carné utilización tratamientos fitosanitarios. Experiencia en fitosanitarios.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394926\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469491795",
-      "localidad_asset0": "Zamora",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285682002496",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285682002496/Empleo",
-      "geografico": {
-        "lon": -5.745313,
-        "lat": 41.507324
-      }
-    },
-    {
-      "titulo": "COCINEROS, EN GENERAL",
-      "provincia": "Salamanca",
-      "fecha_publicacion": "2026-11-29",
-      "descripcion": "<p>SE OFRECE POR LA EMPRESA SB ASOCIADOS SERVICIOS DEPENDENCIA 2015 SL, UN PUESTO DE TRABAJO EN LA CATEGORIA DE COCINERO. LAS PERSONS INTERESADAS DEBERÁN ENVIAR SU CV A LA DIRECCIÓN DE CORREO ELECTRÓNICO: sbasociadosjyp@hotmail.com EL CONTRATO SERÁ INDEFINIDO A JORNADA PARCIAL, 04HS/DIA. LAS FUNCIONES SEGÚN LO ESPECIFICADO EN LA OFERTA SON LAS PROPIAS DE UN COCINERO PARA UNA RESIDENCIA DE MAYORES.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399193\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298384421",
-      "localidad_asset0": "Villasrubias",
-      "localidad_asset2": 37,
-      "documentos_asociados": null,
-      "identificador": "1285702478482",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478482/Empleo",
-      "geografico": {
-        "lon": -6.640429,
-        "lat": 40.338223
-      }
-    },
-    {
-      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
-      "provincia": "Segovia",
-      "fecha_publicacion": "2026-11-28",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399119\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298581065",
-      "localidad_asset0": "Ortigosa del Monte",
-      "localidad_asset2": 40,
-      "documentos_asociados": null,
-      "identificador": "1285702478538",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478538/Empleo",
-      "geografico": {
-        "lon": -4.17585158205,
-        "lat": 40.8424484126
-      }
-    },
-    {
-      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-29",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399190\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297828529",
-      "localidad_asset0": "Cuadros",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702478622",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478622/Empleo",
-      "geografico": {
-        "lon": -5.636376,
-        "lat": 42.711884
-      }
-    },
-    {
-      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-28",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399093\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297860755",
-      "localidad_asset0": "León",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702478678",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478678/Empleo",
-      "geografico": {
-        "lon": -5.5670958,
-        "lat": 42.59873
-      }
-    },
-    {
-      "titulo": "MECÁNICOS DE MANTENIMIENTO Y REPARACIÓN DE AUTOMOCIÓN, EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-28",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399098\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297794667",
-      "localidad_asset0": "Cacabelos",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702478706",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478706/Empleo",
-      "geografico": {
-        "lon": -6.725914,
-        "lat": 42.598667
-      }
-    },
-    {
-      "titulo": "PEONES FORESTALES",
-      "provincia": "Soria",
-      "fecha_publicacion": "2026-11-29",
-      "descripcion": "<p>CONTRATO INDEFINIDO JORNADA COMPLETA INTERESADOS LLAMAR AL: 634 822 620</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399197\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469107806",
-      "localidad_asset0": "Almazán",
-      "localidad_asset2": 42,
-      "documentos_asociados": null,
-      "identificador": "1285702478818",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478818/Empleo",
-      "geografico": {
-        "lon": -2.5331845,
-        "lat": 41.485928
-      }
-    },
-    {
-      "titulo": "FORMADORES DE FORMACIÓN PARA EL EMPLEO",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-28",
-      "descripcion": "<p>DOCENTE MAMR0108: MONTAJE DE MUEBLES Y ELEMENTOS DE CARPINTERÍA en Villalbilla de Burgos (Burgos) Requisitos del puesto -Titulación académica: Arquitecto, Ingeniero Industrial, Ingeniero de Montes, Ingeniero de Organización Industrial, Arquitecto Técnico, Ingeniero Técnico Industrial, Ingeniero Técnico en Diseño Industrial, Ingeniero Técnico Forestal, Técnico Sup en Producción de Madera y Mueble, Técnico Superior en Desarrollo de Productos en Carpintería y Mueble, certificado profesionalidad familia profesional de madera, mueble y corcho. -Formación complementaria: Máster del Profesorado. Estudios universitarios pedagógicos (Magisterio, Psicología, Psicopedagogía o Pedagogía). CAP. Título de Formador Ocupacional. Certificado de Profesionalidad de Docencia de la Formación Profesional para el Empleo SSCE0110. -Permiso de conducir y vehículo. Condiciones laborales -Contrato temporal (5 meses) a jornada parcial (9:00 a 14:00) Número de puestos: 2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399239\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297708284",
-      "localidad_asset0": "Villalbilla de Burgos",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702478846",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478846/Empleo",
-      "geografico": {
-        "lon": -3.7788184,
-        "lat": 42.346962
-      }
-    },
-    {
-      "titulo": "Vendedor",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Laboratorios Iberpós busca para Valladolid y provincia vendedor comisionista de farmacia. Ofrecemos: Comisiones muy atractivas. Ayuda económica para gastos comerciales. Incentivos adicionales por objetivo. Cartera de clientes consolidada.</p> <p>Interesados envíen currículum vitae a: laboratorios@iberpos.com.</p> Oferta publicada en El Norte de Castilla",
-      "provincia_alternativa": null,
-      "fuente_contenido": "Internet / Prensa",
-      "localidad_asset": null,
-      "localidad_asset0": null,
-      "localidad_asset2": null,
-      "documentos_asociados": null,
-      "identificador": "1285702487325",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702487325/Empleo",
-      "geografico": null
-    },
-    {
-      "titulo": "PROFESORES DEL ÁREA DE MATEMÁTICAS (ENSEÑANZA SECUNDARIA)",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Funciones y tareas a desempeñar: - Profesor de Curso Competencias matemáticas para demandantes de empleo Requisitos del puesto: - Se precisa docente para impartición FCOV27 Competencias clave nivel 2 para certificados de profesionalidad sin idiomas: competencia matemática. 120 horas. Titulación requerida: - Título oficial de Grado, Licenciatura o Diplomatura en el ámbito matemático - Acreditación docente:  - Máster en formación del profesorado,  - CAP,  - Docencia de la formación profesional para el empleo,  - Habilitación para la docencia en grados A, B y C del sistema de Formación Profesional,  - Acreditar 600 horas de impartición de formación profesional para el empleo. Experiencia Profesional requerida:  - Con acreditación: 1 año,  - Sin acreditación: 3 años Condiciones laborales: - Laboral Temporal duración 1 año.  - Horario Mañana parcial</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399210\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298069830",
-      "localidad_asset0": "Carrión de los Condes",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285702554872",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554872/Empleo",
-      "geografico": {
-        "lon": -4.6024327,
-        "lat": 42.337337
-      }
-    },
-    {
-      "titulo": "Ayudante de cocina",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Se necesita señora ayudante de cocina, con experiencia, para cafetería restaurante, Valladolid.</p> <p>Teléfono: 686947190.</p> Oferta publicada en El Norte de Castilla",
-      "provincia_alternativa": null,
-      "fuente_contenido": "Internet / Prensa",
-      "localidad_asset": null,
-      "localidad_asset0": null,
-      "localidad_asset2": null,
-      "documentos_asociados": null,
-      "identificador": "1285702603499",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702603499/Empleo",
-      "geografico": null
-    },
-    {
-      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
-      "provincia": "Salamanca",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399240\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298290249",
-      "localidad_asset0": "Montejo",
-      "localidad_asset2": 37,
-      "documentos_asociados": null,
-      "identificador": "1285702963757",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702963757/Empleo",
-      "geografico": {
-        "lon": -5.622796,
-        "lat": 40.631813
-      }
-    },
-    {
-      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399243\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297888504",
-      "localidad_asset0": "Ponferrada",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702964529",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964529/Empleo",
-      "geografico": {
-        "lon": -6.598259,
-        "lat": 42.549995
-      }
-    },
-    {
-      "titulo": "MONITORES Y/O ANIMADORES DEPORTIVOS",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Impartición de clases de pilates y gimnasia en Aguilar de Campoo y Reinosa.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399316\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298051138",
-      "localidad_asset0": "Aguilar de Campoo",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285703033112",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703033112/Empleo",
-      "geografico": {
-        "lon": -4.262214,
-        "lat": 42.79319
-      }
-    },
-    {
-      "titulo": "AGENTES DE DESARROLLO LOCAL",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>1.Dinamización de la red empresarial: Captación y adhesión de restaurantes, hoteles, comercios, productores alimentarios,artesanos y oficinas de turismo como ptos oficiales de sellado. 2.Capacitación local: Formación drcta al personal de los establecimientos adheridos sobre el uso del pasaporte oficial, estándares de calidad y atención al viajero tipo roadtrip. 3.Coordinar acciones externas: Supervisión técnica y entrega de contenidos a las empresas adjudicatarias del diseño de marca, web inmersiva/app y roadbook digital, pasaporte físico y señalización/hitos kilométricos. 4.Apoyo a la promoción y eventos: Organización logística,convocatoria de colectivos (moteros, autocaravanistas, coches clásicos,medios e influencers), apoyo en 5 eventos de lanzamiento (uno porcomarca palentina más Palencia cap y Santander). REQUISITOS:*Diplomatura, Licenciatura o Grado *Conocimiento del tejido empresarial provincial *Informática y habilidades de comunicación. INTERESADOS ENVIAR C.V. A: aradueycampos@gmail.com. REF:24464</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399280\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298134961",
-      "localidad_asset0": "Villada",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285702731283",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731283/Empleo",
-      "geografico": {
-        "lon": -4.96879,
-        "lat": 42.249454
-      }
-    },
-    {
-      "titulo": "ASISTENTES DOMICILIARIOS",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>AUXILIAR DE AYUDA A DOMICILIO para Zamora. FUNCIONES Y TAREAS A DESEMPEÑAR: * Cuidado y atención de persona mayor dependiente, aseo, cuidado del hogar y elaboración de comidas. REQUISITOS DEL PUESTO: * Titulación de Ayuda a Domicilio. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24450.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399266\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469491795",
-      "localidad_asset0": "Zamora",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285702554751",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554751/Empleo",
-      "geografico": {
-        "lon": -5.745313,
-        "lat": 41.507324
-      }
-    },
-    {
-      "titulo": "PROFESORES DEL ÁREA DE CULTURA CLÁSICA (ENSEÑANZA SECUNDARIA)",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Interinidad. Causa: IT. Fecha fin aproximada: 22/12/2026 Jornada parcial: 11 horas lectivas semanales. 1º.- Estar en posesión de una de las siguientes titulaciones: -LICENCIADO EN FILOLOGÍA CLÁSICA -LICENCIADO EN FILOLOGÍA ROMÁNICA -GRADO EN ESTUDIOS CLÁSICOS Y ROMÁNICOS 2º.- Máster en secundaria; en su defecto el CAP (curso de aptitud pedagógica y didáctica).</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399309\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298103860",
-      "localidad_asset0": "Palencia",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285703033992",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703033992/Empleo",
-      "geografico": {
-        "lon": -4.532032,
-        "lat": 42.01112
-      }
-    },
-    {
-      "titulo": "PERSONAL DE LIMPIEZA O LIMPIADORES EN GENERAL",
-      "provincia": "Salamanca",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>PERSONAL DE LIMPIEZA PARA OFICINA EN BÉJAR. JORNADA DE 7,2 HORAS SEMANALES, DE LUNES A VIERNES, EN HORARIO DE MAÑANA ANTES DE LAS 10:00 O DE TARDE DESPUÉS DE LAS 20:00 HORAS. CONTRATO DE 16 DÍAS PARA SUSTITUCIÓN DE VACACIONES.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399297\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298197469",
-      "localidad_asset0": "Béjar",
-      "localidad_asset2": 37,
-      "documentos_asociados": null,
-      "identificador": "1285702964135",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964135/Empleo",
-      "geografico": {
-        "lon": -5.76888,
-        "lat": 40.388638
-      }
-    },
-    {
-      "titulo": "MÉDICOS, MEDICINA GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>MEDICO/A PARA RESIDENCIA BUENOS AIRES EN CASTRILLO DE SAN PELAYO, LEÓN. INTERESADOS ENVIAR CV A direccion.buenosaires@neurocarehome.es CON COPIA A ecylbaneza@jcyl.es. EN ASUNTO PONER MEDICO/A</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399288\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298033122",
-      "localidad_asset0": "Villazala",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702731846",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731846/Empleo",
-      "geografico": {
-        "lon": -5.8531885,
-        "lat": 42.360737
-      }
-    },
-    {
-      "titulo": "PROFESORES TÉCNICOS DE FORMACIÓN PROFESIONAL (FABRICACIÓN MECÁNICA)",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Se precisa PROFESOR/A DE ORGANIZACIÓN Y PROYECTOS DE FABRICACIÓN MECÁNICA para CIFP, dependiente de la Dirección Provincial de Educación de Burgos. Contrato temporal a jornada completa con fecha fin probable 22/12/2026. Nivel formativo: Ingeniería, Ingeniería Técnica, Licenciatura, Grado Universitario o Diplomatura (Ingeniería Industrial, Aeronáutica, de Minas, de Materiales, Organización Industrial, Automática y Electrón. Industrial, Ing. Técnica Industrial, de Minas, de Diseño Industrial, Naval, Aeronáutico, Agrícola, Obras Públicas, Licenciatura o Diplomatura en Máquinas Navales). Máster en Educación Secundaria, Bachillerato, FP y otras enseñanzas o CAP. Oferta dirigida a personas inscritas en los Servicios Públicos de Empleo.  No se contestarán candidaturas sin los requisitos pedidos.  INTERESADOS contactar con nombre y DNI/NIE a ecyljuandepadilla.ofertas@jcyl.es referencia ?OFERTA 23697 PROFESOR MECÁNICA?.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398513\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297447246",
-      "localidad_asset0": "Burgos",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702731874",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731874/Empleo",
-      "geografico": {
-        "lon": -3.70205869083,
-        "lat": 42.3408235575
-      }
-    },
-    {
       "titulo": "CAMAREROS, EN GENERAL",
       "provincia": "León",
       "fecha_publicacion": "2026-10-23",
@@ -6320,25 +5699,6 @@
       }
     },
     {
-      "titulo": "TRABAJADORES DE GANADO PORCINO EN INTENSIVO",
-      "provincia": "Segovia",
-      "fecha_publicacion": "2026-11-25",
-      "descripcion": "<p>Funciones y tareas a desempeñar: * Control del ciclo reproductivo de las hembras y los machos * Detectar celos y aplicar técnicas preproductivas</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399107\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298425057",
-      "localidad_asset0": "Coca",
-      "localidad_asset2": 40,
-      "documentos_asociados": null,
-      "identificador": "1285701332805",
-      "actualizacionmetadatos": "2026-11-25",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285701332805/Empleo",
-      "geografico": {
-        "lon": -4.524248,
-        "lat": 41.216118
-      }
-    },
-    {
       "titulo": "INJERTADORES Y/O PODADORES",
       "provincia": "Valladolid",
       "fecha_publicacion": "2026-11-25",
@@ -6935,6 +6295,795 @@
       "geografico": {
         "lon": -5.493184,
         "lat": 42.594204
+      }
+    },
+    {
+      "titulo": "PEONES DE LA INDUSTRIA MANUFACTURERA, EN GENERAL",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-26",
+      "descripcion": "<p>OPERARIO DE PRODUCCIÓN Y ALMACENERO.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399188\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469259367",
+      "localidad_asset0": "Iscar",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285701909327",
+      "actualizacionmetadatos": "2026-11-26",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285701909327/Empleo",
+      "geografico": {
+        "lon": -4.532956,
+        "lat": 41.36359
+      }
+    },
+    {
+      "titulo": "MAESTROS DE EDUCACIÓN PRIMARIA, EN GENERAL",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-26",
+      "descripcion": "<p>MAESTROS DE EDUCACION PRIMARIA EN BUENAVISTA DE VALDAVIA Las Funciones y Tareas a Desempeñar son: - Organización y supervisión de actividades.  - Impartición talleres y realización de actividades. - Dinamización del grupo de alumnos menores en riesgo de exclusión social.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399152\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298067132",
+      "localidad_asset0": "Buenavista de Valdavia",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285701815516",
+      "actualizacionmetadatos": "2026-11-26",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285701815516/Empleo",
+      "geografico": {
+        "lon": -4.613403,
+        "lat": 42.636326
+      }
+    },
+    {
+      "titulo": "MECÁNICOS DE MANTENIMIENTO DE EDIFICIOS Y EQUIPAMIENTOS URBANOS",
+      "provincia": "Segovia",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399015\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298563848",
+      "localidad_asset0": "Segovia",
+      "localidad_asset2": 40,
+      "documentos_asociados": null,
+      "identificador": "1285702092584",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702092584/Empleo",
+      "geografico": {
+        "lon": -4.1130023,
+        "lat": 40.94356
+      }
+    },
+    {
+      "titulo": "Operario/a de servicios múltiples para Ayto. de Torrecaballeros (Segovia)",
+      "provincia": "Segovia",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p><strong>Convoca:</strong> Ayuntamiento de Torrecaballeros</p> <p><strong>Cuerpo:</strong> OPERARIO/A DE SERVICIOS MÚLTIPLES</p> <p><strong>Plazas:</strong> 1 + Bolsa de empleo</p> <p><strong>Acceso</strong>: Concurso</p> <p><strong>Titulación</strong>: Certificado escolaridad o equivalente (dato meramente informativo, consulte las bases para mayor seguridad)</p> <p><strong>Plazo: </strong>04 de diciembre de 2026</p> <p><strong>Observaciones:</strong> Permiso de conducir</p><p><strong>Información obtenida de: </strong>Empleo público. BOP Segovia 27/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://torrecaballeros.sedelectronica.es/preview-document/e9058eae-5b78-4d08-ba27-53bb9207c517/\" target=\"_blank\">Consulte convocatoria</a></li><li><a href=\"https://www.dipsegovia.es/documents/39512/16853606-693d-4349-be20-f175750cec61\" target=\"_blank\">Consulte BOP</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179298569184",
+      "localidad_asset0": "Torrecaballeros",
+      "localidad_asset2": 40,
+      "documentos_asociados": null,
+      "identificador": "1285702225119",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702225119/Empleo",
+      "geografico": {
+        "lon": -4.0222955,
+        "lat": 40.995888
+      }
+    },
+    {
+      "titulo": "Técnico Especialista de Laboratorio Microscopía Electrónica (Valladolid)",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p><strong>Convoca: </strong>Universidad de Valladolid</p> <p><strong>Cuerpo: </strong>TÉCNICO/A ESPECIALISTA DE LABORATORIO MICROSCOPÍA ELECTRÓNICA</p> <p><strong>Plazas: </strong>Bolsa de Empleo</p> <p><strong>Acceso: </strong>Concurso-Oposición</p> <p><strong>Titulación: </strong>Bachiller, Técnico Superior o equivalente</p> <p><strong>Plazo: </strong>10 de diciembre 2026</p><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 27/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://bocyl.jcyl.es/boletines/2026/11/27/pdf/BOCYL-D-27112026-230-23.pdf\" target=\"_blank\">Consulte convocatoria y plazo BOCYL</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179469311668",
+      "localidad_asset0": "Valladolid",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285702277053",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702277053/Empleo",
+      "geografico": {
+        "lon": -4.724532,
+        "lat": 41.652252
+      }
+    },
+    {
+      "titulo": "CAMAREROS, EN GENERAL",
+      "provincia": "Ávila",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399066\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297189062",
+      "localidad_asset0": "Aldehuela (La)",
+      "localidad_asset2": 5,
+      "documentos_asociados": null,
+      "identificador": "1285702313456",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702313456/Empleo",
+      "geografico": {
+        "lon": -5.40966710781,
+        "lat": 40.4106418799
+      }
+    },
+    {
+      "titulo": "EMPLEADOS ADMINISTRATIVOS, EN GENERAL",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>GESTION CONTABLE, FINANCIERA, DE RECURSOS HUMANOS Y TAREAS DE ADMINISTRACION EN GENERAL</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399258\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469304082",
+      "localidad_asset0": "Tordehumos",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285702280110",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702280110/Empleo",
+      "geografico": {
+        "lon": -5.15924061835,
+        "lat": 41.8148031501
+      }
+    },
+    {
+      "titulo": "ENCARGADOS DE OBRA CIVIL, EN GENERAL",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-20",
+      "descripcion": "<p>Se necesita un Encargado de Obra, especialización Obra Civil, para incorporación inmediata. Vehículo Propio Formación en PRL de su puesto de trabajo. Formacion demostrable en su puesto de trabajo</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398873\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297429124",
+      "localidad_asset0": "Aranda de Duero",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285699836806",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285699836806/Empleo",
+      "geografico": {
+        "lon": -3.68877,
+        "lat": 41.67027
+      }
+    },
+    {
+      "titulo": "ASISTENTES DOMICILIARIOS",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-10-28",
+      "descripcion": "<p>Oferta Núm. 22448 AUXILIAR DE AYUDA A DOMICILIO para Moreruela de Tábara (Zamora). Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Atención a usuarios/as en su domicilio. CONDICIONES LABORALES: Contrato Indefinido. Jornada parcial de 16 horas y media semanales. REQUISITOS: Se valorará formación Sociosanitaria.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=397264\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469400813",
+      "localidad_asset0": "Moreruela de Tábara",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285693772631",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285693772631/Empleo",
+      "geografico": {
+        "lon": -5.867853,
+        "lat": 41.79734
+      }
+    },
+    {
+      "titulo": "ELECTROMECÁNICOS DE MANTENIMIENTO INDUSTRIAL (MANTENIMIENTO Y REPARACIÓN GENERAL)",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>REPARACIÓN DE MAQUINARIA DE OBRA PÚBLICA. MANTENIMIENTO DE MAQUINARIA DE OBRA PÚBLICA. MANTENIMIENTO CORRECTIVO Y PREVENTIVO. - Revisión y reparaciones de todo tipo de maquinaria en taller. - Limpieza y puesta a punto de maquinaria. - Cambios de filtros. - Cambios de aceite. - Engrasado de máquinas. - Reparación de motores. - Reparación de servotransmisión.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399245\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297729243",
+      "localidad_asset0": "Villariezo",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285702237931",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702237931/Empleo",
+      "geografico": {
+        "lon": -3.73238778681,
+        "lat": 42.2696563188
+      }
+    },
+    {
+      "titulo": "CONDUCTORES-OPERADORES DE MAQUINARIA AGRÍCOLA CON MOTOR, EN GENERAL",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-09-22",
+      "descripcion": "<p>Oferta Núm 20110 de TÉCNICO AGRÍCOLA para ZAMORA. Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Conducir y manejar maquinaria agrícola para tratamientos fitosanitarios, revisar equipos, preparar mezclas. Realizar mantenimiento y revisión de maquinaria y equipos. Asesorar al cliente sobre manejo de los productos. Cumplir normas riesgos laborales. CONDICIONES: Contrato indefinido a jornada completa. Disponibilidad para desplazarse entre centros de trabajo. REQUISITOS: Ingeniero Técnico Agrícola o similar, Ingeniero Agrónomo o similar. Técnico Superior FP (Familia Agraria). Permiso de conducir. Carné de carretillero. Carné utilización tratamientos fitosanitarios. Experiencia en fitosanitarios.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394926\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469491795",
+      "localidad_asset0": "Zamora",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285682002496",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285682002496/Empleo",
+      "geografico": {
+        "lon": -5.745313,
+        "lat": 41.507324
+      }
+    },
+    {
+      "titulo": "COCINEROS, EN GENERAL",
+      "provincia": "Salamanca",
+      "fecha_publicacion": "2026-11-29",
+      "descripcion": "<p>SE OFRECE POR LA EMPRESA SB ASOCIADOS SERVICIOS DEPENDENCIA 2015 SL, UN PUESTO DE TRABAJO EN LA CATEGORIA DE COCINERO. LAS PERSONS INTERESADAS DEBERÁN ENVIAR SU CV A LA DIRECCIÓN DE CORREO ELECTRÓNICO: sbasociadosjyp@hotmail.com EL CONTRATO SERÁ INDEFINIDO A JORNADA PARCIAL, 04HS/DIA. LAS FUNCIONES SEGÚN LO ESPECIFICADO EN LA OFERTA SON LAS PROPIAS DE UN COCINERO PARA UNA RESIDENCIA DE MAYORES.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399193\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298384421",
+      "localidad_asset0": "Villasrubias",
+      "localidad_asset2": 37,
+      "documentos_asociados": null,
+      "identificador": "1285702478482",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478482/Empleo",
+      "geografico": {
+        "lon": -6.640429,
+        "lat": 40.338223
+      }
+    },
+    {
+      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
+      "provincia": "Segovia",
+      "fecha_publicacion": "2026-11-28",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399119\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298581065",
+      "localidad_asset0": "Ortigosa del Monte",
+      "localidad_asset2": 40,
+      "documentos_asociados": null,
+      "identificador": "1285702478538",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478538/Empleo",
+      "geografico": {
+        "lon": -4.17585158205,
+        "lat": 40.8424484126
+      }
+    },
+    {
+      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-29",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399190\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297828529",
+      "localidad_asset0": "Cuadros",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702478622",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478622/Empleo",
+      "geografico": {
+        "lon": -5.636376,
+        "lat": 42.711884
+      }
+    },
+    {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-28",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399093\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297860755",
+      "localidad_asset0": "León",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702478678",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478678/Empleo",
+      "geografico": {
+        "lon": -5.5670958,
+        "lat": 42.59873
+      }
+    },
+    {
+      "titulo": "MECÁNICOS DE MANTENIMIENTO Y REPARACIÓN DE AUTOMOCIÓN, EN GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-28",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399098\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297794667",
+      "localidad_asset0": "Cacabelos",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702478706",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478706/Empleo",
+      "geografico": {
+        "lon": -6.725914,
+        "lat": 42.598667
+      }
+    },
+    {
+      "titulo": "PEONES FORESTALES",
+      "provincia": "Soria",
+      "fecha_publicacion": "2026-11-29",
+      "descripcion": "<p>CONTRATO INDEFINIDO JORNADA COMPLETA INTERESADOS LLAMAR AL: 634 822 620</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399197\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469107806",
+      "localidad_asset0": "Almazán",
+      "localidad_asset2": 42,
+      "documentos_asociados": null,
+      "identificador": "1285702478818",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478818/Empleo",
+      "geografico": {
+        "lon": -2.5331845,
+        "lat": 41.485928
+      }
+    },
+    {
+      "titulo": "FORMADORES DE FORMACIÓN PARA EL EMPLEO",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-28",
+      "descripcion": "<p>DOCENTE MAMR0108: MONTAJE DE MUEBLES Y ELEMENTOS DE CARPINTERÍA en Villalbilla de Burgos (Burgos) Requisitos del puesto -Titulación académica: Arquitecto, Ingeniero Industrial, Ingeniero de Montes, Ingeniero de Organización Industrial, Arquitecto Técnico, Ingeniero Técnico Industrial, Ingeniero Técnico en Diseño Industrial, Ingeniero Técnico Forestal, Técnico Sup en Producción de Madera y Mueble, Técnico Superior en Desarrollo de Productos en Carpintería y Mueble, certificado profesionalidad familia profesional de madera, mueble y corcho. -Formación complementaria: Máster del Profesorado. Estudios universitarios pedagógicos (Magisterio, Psicología, Psicopedagogía o Pedagogía). CAP. Título de Formador Ocupacional. Certificado de Profesionalidad de Docencia de la Formación Profesional para el Empleo SSCE0110. -Permiso de conducir y vehículo. Condiciones laborales -Contrato temporal (5 meses) a jornada parcial (9:00 a 14:00) Número de puestos: 2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399239\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297708284",
+      "localidad_asset0": "Villalbilla de Burgos",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285702478846",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478846/Empleo",
+      "geografico": {
+        "lon": -3.7788184,
+        "lat": 42.346962
+      }
+    },
+    {
+      "titulo": "Vendedor",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Laboratorios Iberpós busca para Valladolid y provincia vendedor comisionista de farmacia. Ofrecemos: Comisiones muy atractivas. Ayuda económica para gastos comerciales. Incentivos adicionales por objetivo. Cartera de clientes consolidada.</p> <p>Interesados envíen currículum vitae a: laboratorios@iberpos.com.</p> Oferta publicada en El Norte de Castilla",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Internet / Prensa",
+      "localidad_asset": null,
+      "localidad_asset0": null,
+      "localidad_asset2": null,
+      "documentos_asociados": null,
+      "identificador": "1285702487325",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702487325/Empleo",
+      "geografico": null
+    },
+    {
+      "titulo": "PROFESORES DEL ÁREA DE MATEMÁTICAS (ENSEÑANZA SECUNDARIA)",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Funciones y tareas a desempeñar: - Profesor de Curso Competencias matemáticas para demandantes de empleo Requisitos del puesto: - Se precisa docente para impartición FCOV27 Competencias clave nivel 2 para certificados de profesionalidad sin idiomas: competencia matemática. 120 horas. Titulación requerida: - Título oficial de Grado, Licenciatura o Diplomatura en el ámbito matemático - Acreditación docente:  - Máster en formación del profesorado,  - CAP,  - Docencia de la formación profesional para el empleo,  - Habilitación para la docencia en grados A, B y C del sistema de Formación Profesional,  - Acreditar 600 horas de impartición de formación profesional para el empleo. Experiencia Profesional requerida:  - Con acreditación: 1 año,  - Sin acreditación: 3 años Condiciones laborales: - Laboral Temporal duración 1 año.  - Horario Mañana parcial</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399210\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298069830",
+      "localidad_asset0": "Carrión de los Condes",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285702554872",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554872/Empleo",
+      "geografico": {
+        "lon": -4.6024327,
+        "lat": 42.337337
+      }
+    },
+    {
+      "titulo": "Ayudante de cocina",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Se necesita señora ayudante de cocina, con experiencia, para cafetería restaurante, Valladolid.</p> <p>Teléfono: 686947190.</p> Oferta publicada en El Norte de Castilla",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Internet / Prensa",
+      "localidad_asset": null,
+      "localidad_asset0": null,
+      "localidad_asset2": null,
+      "documentos_asociados": null,
+      "identificador": "1285702603499",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702603499/Empleo",
+      "geografico": null
+    },
+    {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "Salamanca",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399240\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298290249",
+      "localidad_asset0": "Montejo",
+      "localidad_asset2": 37,
+      "documentos_asociados": null,
+      "identificador": "1285702963757",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702963757/Empleo",
+      "geografico": {
+        "lon": -5.622796,
+        "lat": 40.631813
+      }
+    },
+    {
+      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399243\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297888504",
+      "localidad_asset0": "Ponferrada",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702964529",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964529/Empleo",
+      "geografico": {
+        "lon": -6.598259,
+        "lat": 42.549995
+      }
+    },
+    {
+      "titulo": "MONITORES Y/O ANIMADORES DEPORTIVOS",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Impartición de clases de pilates y gimnasia en Aguilar de Campoo y Reinosa.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399316\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298051138",
+      "localidad_asset0": "Aguilar de Campoo",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703033112",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703033112/Empleo",
+      "geografico": {
+        "lon": -4.262214,
+        "lat": 42.79319
+      }
+    },
+    {
+      "titulo": "AGENTES DE DESARROLLO LOCAL",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>1.Dinamización de la red empresarial: Captación y adhesión de restaurantes, hoteles, comercios, productores alimentarios,artesanos y oficinas de turismo como ptos oficiales de sellado. 2.Capacitación local: Formación drcta al personal de los establecimientos adheridos sobre el uso del pasaporte oficial, estándares de calidad y atención al viajero tipo roadtrip. 3.Coordinar acciones externas: Supervisión técnica y entrega de contenidos a las empresas adjudicatarias del diseño de marca, web inmersiva/app y roadbook digital, pasaporte físico y señalización/hitos kilométricos. 4.Apoyo a la promoción y eventos: Organización logística,convocatoria de colectivos (moteros, autocaravanistas, coches clásicos,medios e influencers), apoyo en 5 eventos de lanzamiento (uno porcomarca palentina más Palencia cap y Santander). REQUISITOS:*Diplomatura, Licenciatura o Grado *Conocimiento del tejido empresarial provincial *Informática y habilidades de comunicación. INTERESADOS ENVIAR C.V. A: aradueycampos@gmail.com. REF:24464</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399280\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298134961",
+      "localidad_asset0": "Villada",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285702731283",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731283/Empleo",
+      "geografico": {
+        "lon": -4.96879,
+        "lat": 42.249454
+      }
+    },
+    {
+      "titulo": "ASISTENTES DOMICILIARIOS",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>AUXILIAR DE AYUDA A DOMICILIO para Zamora. FUNCIONES Y TAREAS A DESEMPEÑAR: * Cuidado y atención de persona mayor dependiente, aseo, cuidado del hogar y elaboración de comidas. REQUISITOS DEL PUESTO: * Titulación de Ayuda a Domicilio. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24450.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399266\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469491795",
+      "localidad_asset0": "Zamora",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285702554751",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554751/Empleo",
+      "geografico": {
+        "lon": -5.745313,
+        "lat": 41.507324
+      }
+    },
+    {
+      "titulo": "PROFESORES DEL ÁREA DE CULTURA CLÁSICA (ENSEÑANZA SECUNDARIA)",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Interinidad. Causa: IT. Fecha fin aproximada: 22/12/2026 Jornada parcial: 11 horas lectivas semanales. 1º.- Estar en posesión de una de las siguientes titulaciones: -LICENCIADO EN FILOLOGÍA CLÁSICA -LICENCIADO EN FILOLOGÍA ROMÁNICA -GRADO EN ESTUDIOS CLÁSICOS Y ROMÁNICOS 2º.- Máster en secundaria; en su defecto el CAP (curso de aptitud pedagógica y didáctica).</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399309\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298103860",
+      "localidad_asset0": "Palencia",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703033992",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703033992/Empleo",
+      "geografico": {
+        "lon": -4.532032,
+        "lat": 42.01112
+      }
+    },
+    {
+      "titulo": "PERSONAL DE LIMPIEZA O LIMPIADORES EN GENERAL",
+      "provincia": "Salamanca",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>PERSONAL DE LIMPIEZA PARA OFICINA EN BÉJAR. JORNADA DE 7,2 HORAS SEMANALES, DE LUNES A VIERNES, EN HORARIO DE MAÑANA ANTES DE LAS 10:00 O DE TARDE DESPUÉS DE LAS 20:00 HORAS. CONTRATO DE 16 DÍAS PARA SUSTITUCIÓN DE VACACIONES.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399297\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298197469",
+      "localidad_asset0": "Béjar",
+      "localidad_asset2": 37,
+      "documentos_asociados": null,
+      "identificador": "1285702964135",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964135/Empleo",
+      "geografico": {
+        "lon": -5.76888,
+        "lat": 40.388638
+      }
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>MEDICO/A PARA RESIDENCIA BUENOS AIRES EN CASTRILLO DE SAN PELAYO, LEÓN. INTERESADOS ENVIAR CV A direccion.buenosaires@neurocarehome.es CON COPIA A ecylbaneza@jcyl.es. EN ASUNTO PONER MEDICO/A</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399288\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298033122",
+      "localidad_asset0": "Villazala",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702731846",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731846/Empleo",
+      "geografico": {
+        "lon": -5.8531885,
+        "lat": 42.360737
+      }
+    },
+    {
+      "titulo": "PROFESORES TÉCNICOS DE FORMACIÓN PROFESIONAL (FABRICACIÓN MECÁNICA)",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Se precisa PROFESOR/A DE ORGANIZACIÓN Y PROYECTOS DE FABRICACIÓN MECÁNICA para CIFP, dependiente de la Dirección Provincial de Educación de Burgos. Contrato temporal a jornada completa con fecha fin probable 22/12/2026. Nivel formativo: Ingeniería, Ingeniería Técnica, Licenciatura, Grado Universitario o Diplomatura (Ingeniería Industrial, Aeronáutica, de Minas, de Materiales, Organización Industrial, Automática y Electrón. Industrial, Ing. Técnica Industrial, de Minas, de Diseño Industrial, Naval, Aeronáutico, Agrícola, Obras Públicas, Licenciatura o Diplomatura en Máquinas Navales). Máster en Educación Secundaria, Bachillerato, FP y otras enseñanzas o CAP. Oferta dirigida a personas inscritas en los Servicios Públicos de Empleo.  No se contestarán candidaturas sin los requisitos pedidos.  INTERESADOS contactar con nombre y DNI/NIE a ecyljuandepadilla.ofertas@jcyl.es referencia ?OFERTA 23697 PROFESOR MECÁNICA?.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398513\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297447246",
+      "localidad_asset0": "Burgos",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285702731874",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731874/Empleo",
+      "geografico": {
+        "lon": -3.70205869083,
+        "lat": 42.3408235575
+      }
+    },
+    {
+      "titulo": "ASISTENTES DOMICILIARIOS",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Seleccionamos 2 Gerocultores/as para nuestra Residencia de Mayores ubicada en Antigüedad (Palencia).  ¿Cuáles serán tus funciones y responsabilidades? Asistir y apoyar a las personas residentes en las actividades de la vida diaria que no puedan realizar de forma autónoma (aseo, alimentación, acompañamiento, cambios posturales) así como atención personal y de su entorno, garantizando su bienestar físico y mental. Llamar para pedir cita o enviar correo al NAIVAL16SL@GMAIL.COM (preguntar por (Elena, Cristian o Soraya) Contrato laboral indefinido a jornada completa</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399308\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298058642",
+      "localidad_asset0": "Antigüedad",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703201432",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703201432/Empleo",
+      "geografico": {
+        "lon": -4.119884,
+        "lat": 41.947586
+      }
+    },
+    {
+      "titulo": "Operario/a de Servicios Múltiples para Ayto. de Sta. Mª la Real de Nieva (Segovia)",
+      "provincia": "Segovia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca: </strong>Ayuntamiento de Santa María La Real de Nieva</p> <p><strong>Cuerpo: </strong>Operario/a de Servicios Múltiples</p> <p><strong>Plazas: </strong>1</p> <p><strong>Acceso: </strong>Oposición</p> <p><strong>Titulación: </strong>Certificado de Escolaridad, estudios primarios o equivalente, Carnet B1</p> <p><strong>Plazo: </strong>18 de diciembre 2026 (dato meramente informativo, consulte convocatoria para mayor seguridad)</p><p><strong>Información obtenida de: </strong>Empleo público. BOP 23/11/2026; BOE 28/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://www.dipsegovia.es/documents/39512/e63abff1-9761-b5ef-0b0f-32e2e1eff207\" target=\"_blank\">Consulte bases en BOPSeg. 23/11/2026</a></li><li><a href=\"https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25049.pdf\" target=\"_blank\">Consulte plazo en BOE 28/11/2026</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179298557054",
+      "localidad_asset0": "Santa María La Real de Nieva",
+      "localidad_asset2": 40,
+      "documentos_asociados": null,
+      "identificador": "1285703258021",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703258021/Empleo",
+      "geografico": {
+        "lon": -4.4059925,
+        "lat": 41.069336
+      }
+    },
+    {
+      "titulo": "758 Maestro/a para Junta de Castilla y León",
+      "provincia": "Otra",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca:</strong> Junta de Castilla y León. Consejería de Educación </p> <p><strong>Cuerpo</strong>: MAESTRO/A </p> <p><strong>Plazas:</strong> 758 (75 discapacidad) </p> <p><strong>Acceso</strong>: Concurso-Oposición </p> <p style=\"text-align: justify;\"><strong>Titulación</strong>: Maestro/a, Grado correspondiente, Diplomatura en Profesorado de Educación General Básica, Maestro/a de Primera Enseñanza<br><br><strong>Plazo</strong>: 17 de diciembre de 2026 </p> <p><strong>Observaciones: </strong> Consultar resto de requisitos en convocatoria. Se convocan las siguientes especialidades</p> <ul> <li>Audición y Lenguaje: 44 (4 discapacidad)</li> <li>Educación Física: 62 (6 discapacidad)</li> <li>Educación Infantil: 102 (10 discapacidad)</li> <li>Educación Primaria: 306 (31 discapacidad)</li> <li>Lengua Extranjera, inglés: 92 (9 discapacidad)</li> <li>Música: 30 (3 discapacidad)</li> <li>Pedagogía Terapéutica: 122 (12 discapacidad)</li> </ul><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 26/11/2026; BOE 01/12/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://bocyl.jcyl.es/boletines/2026/11/26/pdf/BOCYL-D-26112026-229-4.pdf\" target=\"_blank\">Consulte convocatoria en BOCYL 26/11/2026</a></li><li><a href=\"https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25246.pdf\" target=\"_blank\">Consulte anuncio en BOE 01/12/2026</a></li></ul></p>",
+      "provincia_alternativa": "Castilla y León",
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": null,
+      "localidad_asset0": null,
+      "localidad_asset2": null,
+      "documentos_asociados": null,
+      "identificador": "1285703343382",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703343382/Empleo",
+      "geografico": null
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "Salamanca",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>LAS PERSONAS INTERESADAS EN EL PUESTO DE TRABAJO DEBERÁN LLAMAR POR TELÉFONO A LOS NÚMEROS: 923162413 o 693041549 EN HORARIO DE MAÑANA DE 10:00HS A 15:00HS Y PREGUNTAR POR LA RESPONSABLE DEL CENTRO QUIEN LES INFORMARÁ SOBRE LAS CONDICIONES DEL PUESTO DE TRABAJO.  SE ADELANTA, QUE SE TRATA DE UN PUESTO DE TRABAJO CON CONTRATO INDEFINIDO, A TIEMPO PARCIAL DE 14HS SEMANALES EN HORARIO A CONVENIR.  LAS FUNCIONES ESTÁN ESPECIFICADAS EN ESTA MISMA OFERTA (CONSULTAR) SE REQUIERE FORMACIÓN ACADÉMICA OFICIAL EN GRADO O LICENCIATURA EN MEDICINA Y/O MEDICINA GERIÁTICA. LA TITULACIÓN DEBERÁ ESTAR HOMOLOGADA PARA LOS ESTUDIOS REALIZADOS EN EL EXTRANJERO.  SE PRECISA LA COLEGIACIÓN PROFESIONAL VIGENTE.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399314\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298269635",
+      "localidad_asset0": "Martiago",
+      "localidad_asset2": 37,
+      "documentos_asociados": null,
+      "identificador": "1285703508219",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703508219/Empleo",
+      "geografico": {
+        "lon": -6.4909806,
+        "lat": 40.453312
+      }
+    },
+    {
+      "titulo": "ANIMADORES SOCIOCULTURALES",
+      "provincia": "León",
+      "fecha_publicacion": "2026-09-10",
+      "descripcion": "<p>N.º OFERTA 19263 DOS PUESTOS DE ANIMADORES SOCIOCULTURALES para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2 DE 09:0 A 14:0H</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394079\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297794667",
+      "localidad_asset0": "Cacabelos",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285677884566",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677884566/Empleo",
+      "geografico": {
+        "lon": -6.725914,
+        "lat": 42.598667
+      }
+    },
+    {
+      "titulo": "CAMAREROS, EN GENERAL",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>CAMARERO/A para empresa de Zamora. FUNCIONES Y TAREAS A DESEMPEÑAR: * Recibir y atender a los clientes, tomar y servir comandas de comida y bebida, gestionar cobros y mantener el orden y la limpieza de su zona de trabajo. REQUISITOS DEL PUESTO: * Se valorará experiencia. CONDICIONES LABORALES: * Contrato indefinido. Jornada parcial de 20 horas semanales los viernes, sábados y domingos. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24478.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399294\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469491795",
+      "localidad_asset0": "Zamora",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285702962821",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702962821/Empleo",
+      "geografico": {
+        "lon": -5.745313,
+        "lat": 41.507324
+      }
+    },
+    {
+      "titulo": "ALBAÑILES",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399361\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469311668",
+      "localidad_asset0": "Valladolid",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285703398375",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703398375/Empleo",
+      "geografico": {
+        "lon": -4.724532,
+        "lat": 41.652252
+      }
+    },
+    {
+      "titulo": "CONDUCTORES DE CAMIÓN CON REMOLQUE Y/O DE TRACTOCAMIÓN",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>? Funciones y tareas a desempeñar - Conductor de camión traíler ? Requisitos del puesto: - Permiso de conducir C+E - 24 meses de experiencia ? Condiciones laborales: - Contrato indefinido a jornada completa ? Número de puestos: 1 ? Para más información y solicitudes: Oferta Nº 24537 de CONDCUCTOR DE CAMIÓN para SANTIBÁÑEZ DE VIDRIALES (Zamora). Los interesados/as podrán recibir más nformación llamando por teléfono a la oficina de empleo 980 631689 en horario de 09:00 a 14:00 horas (sección de ofertas).</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399353\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469441238",
+      "localidad_asset0": "Santibáñez de Vidriales",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285703359536",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359536/Empleo",
+      "geografico": {
+        "lon": -6.01366,
+        "lat": 42.07222
+      }
+    },
+    {
+      "titulo": "CONDUCTORES DE AUTOBÚS URBANO",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399390\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469273430",
+      "localidad_asset0": "Peñafiel",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285703508150",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703508150/Empleo",
+      "geografico": {
+        "lon": -4.1245117,
+        "lat": 41.598473
+      }
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-09-10",
+      "descripcion": "<p>N.º OFERTA 19260 DOS PUESTOS DE MÉDICO para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa y turnos rotativos. PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2 DE 09:0 A 14:0H</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394076\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297794667",
+      "localidad_asset0": "Cacabelos",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285677885836",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677885836/Empleo",
+      "geografico": {
+        "lon": -6.725914,
+        "lat": 42.598667
+      }
+    },
+    {
+      "titulo": "PROFESORES TÉCNICOS DE FORMACIÓN PROFESIONAL (ELECTRICIDAD Y ELECTRÓNICA)",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>PROFESOR DE SECUNDARIA, ESPECIALIDAD: INSTALACIONES ELECTROTECNICAS. CENTRO: IES GUARDO, 9 HORAS LECTIVAS A LA SEMANA. PLAZA NO CUBIERTA HASTA EL 31/08/2027. TITULACION REQUERIDA: LICENCIATURA EN FISICA, INGENIERIA TECNICA O GRADO EN INGENIERIA INDUSTRIAL, INGENIERIA EN TELECOMUNICACION, AERONAUTICA O ELECTRONICA. NO ES IMPRESCINDIBLE DISPONER CERTIFICADO DE APTITUD PEDAGOGICA.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394636\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298084384",
+      "localidad_asset0": "Guardo",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703398761",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703398761/Empleo",
+      "geografico": {
+        "lon": -4.8474772491,
+        "lat": 42.7899222689
+      }
+    },
+    {
+      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-09-10",
+      "descripcion": "<p>N.º OFERTA 19259 DOS PUESTOS DE FISIOTERAPEUTA para Residencia de personas mayores en Cacabelos. REQUISTOS: contar con titulación de diplomatura o grado en fisioterapia. CONDICIONES: Contrato Indefinido a jornada completa PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2 DE 09:0 A 14:0H</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394075\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297794667",
+      "localidad_asset0": "Cacabelos",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285677885938",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677885938/Empleo",
+      "geografico": {
+        "lon": -6.725914,
+        "lat": 42.598667
       }
     },
     {
@@ -8485,25 +8634,6 @@
       }
     },
     {
-      "titulo": "ANIMADORES SOCIOCULTURALES",
-      "provincia": "León",
-      "fecha_publicacion": "2026-09-10",
-      "descripcion": "<p>N.º OFERTA 19263 DOS PUESTOS DE ANIMADORES SOCIOCULTURALES para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394079\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297794667",
-      "localidad_asset0": "Cacabelos",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285677884566",
-      "actualizacionmetadatos": "2026-09-10",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677884566/Empleo",
-      "geografico": {
-        "lon": -6.725914,
-        "lat": 42.598667
-      }
-    },
-    {
       "titulo": "TERAPEUTAS OCUPACIONALES",
       "provincia": "Burgos",
       "fecha_publicacion": "2026-09-08",
@@ -8653,25 +8783,6 @@
       "geografico": {
         "lon": -6.186261,
         "lat": 42.18355
-      }
-    },
-    {
-      "titulo": "TERAPEUTAS OCUPACIONALES",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-09-01",
-      "descripcion": "<p>Oferta de Empleo de TERAPEUTA OCUPACIONAL para las Residencias de Mayores de las localidades de Villarcayo y Maltrana de Mena en Burgos. Necesaria Titulación. Se ofrece contrato Temporal 6 meses con opción de Indefinido, jornada Completa. Se valorará tener permiso de conducir y vehículo propio. Se pagará el desplazamiento entre centros de trabajo.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=393406\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297735539",
-      "localidad_asset0": "Villarcayo de Merindad de Castilla La Vieja",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285675256078",
-      "actualizacionmetadatos": "2026-09-01",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285675256078/Empleo",
-      "geografico": {
-        "lon": -3.573877,
-        "lat": 42.939262
       }
     },
     {
@@ -9033,25 +9144,6 @@
       "geografico": {
         "lon": -5.493184,
         "lat": 42.594204
-      }
-    },
-    {
-      "titulo": "ENFERMEROS DE CUIDADOS GENERALES",
-      "provincia": "Ávila",
-      "fecha_publicacion": "2026-08-10",
-      "descripcion": "<p>SE NECESITA ENFERMERO/A PARA RESIDENCIA DE MAYORES EN LA LOCALIDAD DE LANZAHITA (AVILA). CONTRATO TEMPORAL CON POSIBILIDAD DE INDEFINIDO. INTERESADOS ENVIAR CURRICULUM AL EMAIL seleccion@grupomimara.es</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=391807\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297225437",
-      "localidad_asset0": "Lanzahíta",
-      "localidad_asset2": 5,
-      "documentos_asociados": null,
-      "identificador": "1285669982634",
-      "actualizacionmetadatos": "2026-08-10",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285669982634/Empleo",
-      "geografico": {
-        "lon": -4.9337945,
-        "lat": 40.205246
       }
     },
     {
@@ -9784,25 +9876,6 @@
       "geografico": {
         "lon": -4.1130023,
         "lat": 40.94356
-      }
-    },
-    {
-      "titulo": "ENFERMEROS DE CUIDADOS GENERALES",
-      "provincia": "León",
-      "fecha_publicacion": "2026-06-02",
-      "descripcion": "<p>SE NECESITA CUBRIR DOS PUESTOS DE ATS DUE  EN BEMBIBRE  SE OFRECE CONTRATO INDEFINIDO A JORNADA COMPLETA  SE REQUIERE GRADO UNIVERSITARIO EN ENFERMERIA , CARNET DE CONDUCIR E INFORMATICA BASICA  PERSONAS INTERESADAS CONTACTAR CON LA OFICINA DE EMPLEO DE BEMBIBRE (987511461) EN HORARIO DE 9:00 A 14.00 HORAS INDICANDO OFERTA Nº11430</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=386246\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297775135",
-      "localidad_asset0": "Bembibre",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285645176875",
-      "actualizacionmetadatos": "2026-06-02",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285645176875/Empleo",
-      "geografico": {
-        "lon": -6.4186482,
-        "lat": 42.617176
       }
     },
     {
@@ -13781,6 +13854,44 @@
       }
     },
     {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>AUXILIAR DE ENFERMERÍA-GERIATRÍA para Centro Residencial de Gema del Vino (Zamora). FUNCIONES Y TAREAS A DESEMPEÑAR: * Atención y cuidado de usarios del Centro. REQUISITOS DEL PUESTO: * Técnico en Cuidados Auxiliares de Enfermería o Certificado de Profesionalidad. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MAS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 11775.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=386591\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469371649",
+      "localidad_asset0": "Gema",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285702237716",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702237716/Empleo",
+      "geografico": {
+        "lon": -5.650921,
+        "lat": 41.41824
+      }
+    },
+    {
+      "titulo": "TRABAJADORES DE LA CRÍA DE AVES",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>Peón granja avícola a las afueras de Palencia, necesario disponer de medio de transporte. Contrato indefinido y jornada completa de mañana.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399255\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298103860",
+      "localidad_asset0": "Palencia",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285702313966",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702313966/Empleo",
+      "geografico": {
+        "lon": -4.532032,
+        "lat": 42.01112
+      }
+    },
+    {
       "titulo": "DIRECTORES DE SERVICIOS SOCIALES PARA PERSONAS MAYORES",
       "provincia": "Zamora",
       "fecha_publicacion": "2026-11-27",
@@ -13816,6 +13927,44 @@
       "geografico": {
         "lon": -3.70205869083,
         "lat": 42.3408235575
+      }
+    },
+    {
+      "titulo": "ENFERMEROS DE CUIDADOS GENERALES",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-27",
+      "descripcion": "<p>Controles T.A, pulso, pesos ?Preparación y administración oral de medicación. ?Curas ?Valoración de cuidados. ?Registro de controles. ?Formar parte del Equipo interdisciplinar del centro. ?Atención a las familias.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399228\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297447246",
+      "localidad_asset0": "Burgos",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285702154593",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702154593/Empleo",
+      "geografico": {
+        "lon": -3.70205869083,
+        "lat": 42.3408235575
+      }
+    },
+    {
+      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-10-28",
+      "descripcion": "<p>Oferta Núm. 22421 FISIOTERAPEUTA para Zamora. Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Atención a usuarios/as en domicilio. CONDICIONES LABORALES: Contrato temporal. Jornada parcial. REQUISITOS: Diplomatura o Grado en Fisioterapia.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=397237\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469491795",
+      "localidad_asset0": "Zamora",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285693697812",
+      "actualizacionmetadatos": "2026-11-27",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285693697812/Empleo",
+      "geografico": {
+        "lon": -5.745313,
+        "lat": 41.507324
       }
     },
     {
@@ -13873,196 +14022,6 @@
       "geografico": {
         "lon": -2.641346,
         "lat": 41.59433
-      }
-    },
-    {
-      "titulo": "ELECTRICISTAS DE MANTENIMIENTO Y REPARACIÓN, EN GENERAL",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>ILUNION requiere auxiliar electricista de mantenimiento y reparación en general, con al menos 3 meses de experiencia, para centro de trabajo en Olmedo (Valladolid). Imprescindible certificado de discapacidad.  Interesados enviar currículum a: mcacebes@ilunion.com</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398714\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469269587",
-      "localidad_asset0": "Olmedo",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285703073032",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703073032/Empleo",
-      "geografico": {
-        "lon": -4.680728,
-        "lat": 41.290646
-      }
-    },
-    {
-      "titulo": "AGENTES COMERCIALES",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>CAPTAR CLIENTES VISITAR Y HACER SEGUIMIENTO A LOS CLIENTES. EVALUAR SUS NECESIDADES. FIDELIZAR CLIENTES. VENTA DE REPUESTO, ALQUILER. VENTA DE MAQUINARIA NUEVA Y USADA. CAPTAR REPARACIONES. HACER SEGUIMIENTO DEL MERCADO. CONTRATO INDEFINIDO A JORNADA COMPLETA</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399278\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297729243",
-      "localidad_asset0": "Villariezo",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702554900",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554900/Empleo",
-      "geografico": {
-        "lon": -3.73238778681,
-        "lat": 42.2696563188
-      }
-    },
-    {
-      "titulo": "ENFERMEROS ESPECIALISTAS EN ENFERMERÍA GERIÁTRICA",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Interesados llamar a Oficina Empleo Tordesillas 983 770 471</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399315\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469304512",
-      "localidad_asset0": "Tordesillas",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285703034573",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703034573/Empleo",
-      "geografico": {
-        "lon": -5.0005372557,
-        "lat": 41.5009043718
-      }
-    },
-    {
-      "titulo": "EMPLEADOS ADMINISTRATIVOS, EN GENERAL",
-      "provincia": "Valladolid",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>ADMINISTRATIVO OFICIAL DE PRIMERA CON DISCAPACIDAD. Funciones: Presentación de licitaciones antes los diferentes organismos públicos. Carnet de conducir. Contrato indefinido. Jornada completa. Horario de 8:00 a 14:00 y de 16:00 a 18:30 h. Interesados vincularse a través de la Oficina virtual en el número de Oferta 08/2026/24397 o llamando a la Oficina de empleo San Pablo Tlf: 983 25 98 54 - Opción 2.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399213\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469311668",
-      "localidad_asset0": "Valladolid",
-      "localidad_asset2": 47,
-      "documentos_asociados": null,
-      "identificador": "1285702279992",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702279992/Empleo",
-      "geografico": {
-        "lon": -4.724532,
-        "lat": 41.652252
-      }
-    },
-    {
-      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>AUXILIAR DE ENFERMERÍA-GERIATRÍA para Centro Residencial de Gema del Vino (Zamora). FUNCIONES Y TAREAS A DESEMPEÑAR: * Atención y cuidado de usarios del Centro. REQUISITOS DEL PUESTO: * Técnico en Cuidados Auxiliares de Enfermería o Certificado de Profesionalidad. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MAS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 11775.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=386591\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469371649",
-      "localidad_asset0": "Gema",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285702237716",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702237716/Empleo",
-      "geografico": {
-        "lon": -5.650921,
-        "lat": 41.41824
-      }
-    },
-    {
-      "titulo": "TRABAJADORES DE LA CRÍA DE AVES",
-      "provincia": "Palencia",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>Peón granja avícola a las afueras de Palencia, necesario disponer de medio de transporte. Contrato indefinido y jornada completa de mañana.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399255\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298103860",
-      "localidad_asset0": "Palencia",
-      "localidad_asset2": 34,
-      "documentos_asociados": null,
-      "identificador": "1285702313966",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702313966/Empleo",
-      "geografico": {
-        "lon": -4.532032,
-        "lat": 42.01112
-      }
-    },
-    {
-      "titulo": "PROFESORES DEL ÁREA DE CULTURA CLÁSICA (ENSEÑANZA SECUNDARIA)",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>OFERTA 08/2026/24400. PROFESOR DE LATIN PARA IES LA BUREBA EN BRIVIESCA. CONTRATO TEMPORAL A JORNADA COMPLETA. REQUISITOS DEL PUESTO: LICENCIATURA O GRADO UNIVERSITARIO E FILOLOGÍA CLÁSICA, ROMÁNICA O GRADO EN ESTUDIOS CLÁSICOS Y ROMÁNICOS. LICENCIATURA O GRADO EN FILOLOGÌA HISPÁNICA CON AL MENSO 24 CRÉDITO EN LATÍN.  MASTER EN PROFESORADO DE SECUNDARIA, BACHILLERATO, FP Y OTRAS ENSEÑANZAS O CAP. CONTACTO: OFICINA EMPLEO BRIVIESCA: 947590022</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399216\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297445503",
-      "localidad_asset0": "Briviesca",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702154420",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702154420/Empleo",
-      "geografico": {
-        "lon": -3.3242004007,
-        "lat": 42.5506452202
-      }
-    },
-    {
-      "titulo": "ENFERMEROS DE CUIDADOS GENERALES",
-      "provincia": "Burgos",
-      "fecha_publicacion": "2026-11-27",
-      "descripcion": "<p>Controles T.A, pulso, pesos ?Preparación y administración oral de medicación. ?Curas ?Valoración de cuidados. ?Registro de controles. ?Formar parte del Equipo interdisciplinar del centro. ?Atención a las familias.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399228\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297447246",
-      "localidad_asset0": "Burgos",
-      "localidad_asset2": 9,
-      "documentos_asociados": null,
-      "identificador": "1285702154593",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702154593/Empleo",
-      "geografico": {
-        "lon": -3.70205869083,
-        "lat": 42.3408235575
-      }
-    },
-    {
-      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-10-28",
-      "descripcion": "<p>Oferta Núm. 22421 FISIOTERAPEUTA para Zamora. Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Núm. de la oferta. FUNCIONES: Atención a usuarios/as en domicilio. CONDICIONES LABORALES: Contrato temporal. Jornada parcial. REQUISITOS: Diplomatura o Grado en Fisioterapia.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=397237\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469491795",
-      "localidad_asset0": "Zamora",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285693697812",
-      "actualizacionmetadatos": "2026-11-27",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285693697812/Empleo",
-      "geografico": {
-        "lon": -5.745313,
-        "lat": 41.507324
-      }
-    },
-    {
-      "titulo": "EMPLEADOS ADMINISTRATIVOS, EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-29",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399181\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297985349",
-      "localidad_asset0": "Valencia de Don Juan",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702478454",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702478454/Empleo",
-      "geografico": {
-        "lon": -5.5191197,
-        "lat": 42.29253
       }
     },
     {
@@ -14348,6 +14307,25 @@
       }
     },
     {
+      "titulo": "ELECTRICISTAS DE MANTENIMIENTO Y REPARACIÓN, EN GENERAL",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>ILUNION requiere auxiliar electricista de mantenimiento y reparación en general, con al menos 3 meses de experiencia, para centro de trabajo en Olmedo (Valladolid). Imprescindible certificado de discapacidad.  Interesados enviar currículum a: mcacebes@ilunion.com</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398714\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469269587",
+      "localidad_asset0": "Olmedo",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285703073032",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703073032/Empleo",
+      "geografico": {
+        "lon": -4.680728,
+        "lat": 41.290646
+      }
+    },
+    {
       "titulo": "PEONES DE OBRAS PUBLICAS, EN GENERAL",
       "provincia": "León",
       "fecha_publicacion": "2026-11-30",
@@ -14386,6 +14364,25 @@
       }
     },
     {
+      "titulo": "AGENTES COMERCIALES",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>CAPTAR CLIENTES VISITAR Y HACER SEGUIMIENTO A LOS CLIENTES. EVALUAR SUS NECESIDADES. FIDELIZAR CLIENTES. VENTA DE REPUESTO, ALQUILER. VENTA DE MAQUINARIA NUEVA Y USADA. CAPTAR REPARACIONES. HACER SEGUIMIENTO DEL MERCADO. CONTRATO INDEFINIDO A JORNADA COMPLETA</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399278\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297729243",
+      "localidad_asset0": "Villariezo",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285702554900",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702554900/Empleo",
+      "geografico": {
+        "lon": -3.73238778681,
+        "lat": 42.2696563188
+      }
+    },
+    {
       "titulo": "ENFERMEROS ESPECIALISTAS EN ENFERMERÍA GERIÁTRICA",
       "provincia": "Valladolid",
       "fecha_publicacion": "2026-11-30",
@@ -14402,6 +14399,253 @@
       "geografico": {
         "lon": -4.7215266,
         "lat": 41.582397
+      }
+    },
+    {
+      "titulo": "ENFERMEROS ESPECIALISTAS EN ENFERMERÍA GERIÁTRICA",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Interesados llamar a Oficina Empleo Tordesillas 983 770 471</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399315\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469304512",
+      "localidad_asset0": "Tordesillas",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285703034573",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703034573/Empleo",
+      "geografico": {
+        "lon": -5.0005372557,
+        "lat": 41.5009043718
+      }
+    },
+    {
+      "titulo": "Operario/a de Limpieza para Ayto. de Cubillos (Zamora)",
+      "provincia": "Zamora",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca: </strong>Ayuntamiento de Cubillos</p> <p><strong>Cuerpo: </strong>OPERARIO/A DE LIMPIEZA</p> <p><strong>Plazas: </strong>1</p> <p><strong>Acceso: </strong>Concurso-oposición</p> <p><strong>Titulación: </strong>Graduado en ESO, Graduado escolar, FP de Grado básico o equivalente</p> <p><strong>Plazo: </strong>22 de diciembre 2026 (dato meramente informativo, consulte convocatoria para mayor seguridad)</p><p><strong>Información obtenida de: </strong>Empleo público. BOP Zamora 11/11/2026; BOCYL 13/11/2026: BOE 28/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://bocyl.jcyl.es/boletines/2026/11/13/pdf/BOCYL-D-13112026-220-57.pdf\" target=\"_blank\">Consulte bases en BOCYL 13/11/2026</a></li><li><a href=\"https://www.boe.es/boe/dias/2026/11/28/pdfs/BOE-A-2026-25043.pdf\" target=\"_blank\">Consulte plazo en BOE 28/11/2026</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179469356777",
+      "localidad_asset0": "Cubillos",
+      "localidad_asset2": 49,
+      "documentos_asociados": null,
+      "identificador": "1285703237676",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703237676/Empleo",
+      "geografico": {
+        "lon": -5.739641,
+        "lat": 41.573597
+      }
+    },
+    {
+      "titulo": "Encargado/a General para Ayto. de Villaquilambre (León)",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca: </strong>Ayuntamiento de Villaquilambre</p> <p><strong>Cuerpo:</strong> ENCARGADO/A GENERAL</p> <p><strong>Plazas: </strong>1+Bolsa</p> <p><strong>Acceso: </strong>Oposición</p> <p><strong>Titulación:</strong> Bachillerato o equivalente</p> <p><strong>Plazo: </strong>31 de diciembre 2026</p><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 20/11/2026; BOE 30/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://bocyl.jcyl.es/boletines/2026/11/20/pdf/BOCYL-D-20112026-225-39.pdf\" target=\"_blank\">Consulte bases en BOCYL 20/11/2026</a></li><li><a href=\"https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-A-2026-25153.pdf\" target=\"_blank\">Consulte plazo en BOE 30/11/2026</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179298023568",
+      "localidad_asset0": "Villaquilambre",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703331993",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703331993/Empleo",
+      "geografico": {
+        "lon": -5.557725,
+        "lat": 42.641293
+      }
+    },
+    {
+      "titulo": "Ingeniero/a Técnico/a de Parques y Jardines para Ayto. de Miranda de Ebro (Burgos)",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca:</strong> Ayuntamiento de Miranda de Ebro</p> <p><strong>Cuerpo: </strong> INGENIERO/A TÉCNICO/A DE PARQUES Y JARDINES</p> <p><strong>Plazas:</strong> 1+Bolsa</p> <p><strong>Acceso: </strong>Oposición</p> <p><strong>Titulación: </strong> Grado o diplomatura en Ingeniería Técnica Agrícola, Agronómica y Medio Natural o equivalente</p> <p><strong>Plazo: </strong> 4 de enero de 2026</p><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 15/09/2026; BOE 01/12/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://www.boe.es/boe/dias/2026/12/01/pdfs/BOE-A-2026-25256.pdf\" target=\"_blank\">Consulte anuncio en BOE 01/12/2026</a></li><li><a href=\"https://bocyl.jcyl.es/boletines/2026/09/15/pdf/BOCYL-D-15092026-179-27.pdf\" target=\"_blank\">Consulte bases en BOCYL 15/09/2026</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179297562001",
+      "localidad_asset0": "Miranda de Ebro",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703359150",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359150/Empleo",
+      "geografico": {
+        "lon": -2.9675572,
+        "lat": 42.679066
+      }
+    },
+    {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399311\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298155580",
+      "localidad_asset0": "Villoldo",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703507634",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703507634/Empleo",
+      "geografico": {
+        "lon": -4.5953355,
+        "lat": 42.246044
+      }
+    },
+    {
+      "titulo": "AUXILIARES DE ENFERMERÍA",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Contrato temporal, jornada compelta en Fundación de la tercera Edad Virgen de la Guía, en Quintanar de la Sierra. Titulación auxiliar de enfermería. Enviar CV a residenciaquintanar@yahoo.es</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399381\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297602623",
+      "localidad_asset0": "Quintanar de la Sierra",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703561152",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703561152/Empleo",
+      "geografico": {
+        "lon": -3.038318,
+        "lat": 41.982834
+      }
+    },
+    {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Oferta nº 08/2026/24507. Se busca gerocultor/a para puesto en Ponferrada. Se ofrece contrato temporal a jornada completa. REQUISITOS:  - contar con titulación habilitante - carné de conducir B INTERESADOS CONTACTAR O.E. PONFERRADA tfno. 987410859 ? EXT.2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399323\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297888504",
+      "localidad_asset0": "Ponferrada",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703246504",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703246504/Empleo",
+      "geografico": {
+        "lon": -6.598259,
+        "lat": 42.549995
+      }
+    },
+    {
+      "titulo": "CUIDADORES DE PERSONAS CON DISCAPACIDAD Y/O DEPENDENCIA, EN INSTITUCIONES",
+      "provincia": "Segovia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399378\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298551147",
+      "localidad_asset0": "Sacramenia",
+      "localidad_asset2": 40,
+      "documentos_asociados": null,
+      "identificador": "1285703458748",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703458748/Empleo",
+      "geografico": {
+        "lon": -3.9616995,
+        "lat": 41.49383
+      }
+    },
+    {
+      "titulo": "INSTALADORES DE CONDUCCIONES DE CALEFACCIÓN Y AGUA CALIENTE SANITARIA",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para Hospital de León. Título de Técnico/a en ciclos formativos Grado Medio en Montaje y mantenimiento de Instalaciones de frío, climatización y producción de calor. Contrato de sustitución por IT, jornada completa. Contactar con Oficina de Empleo León Centro, teléfono 987249530 (Ofertas)</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399357\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297860755",
+      "localidad_asset0": "León",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703359470",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359470/Empleo",
+      "geografico": {
+        "lon": -5.5670958,
+        "lat": 42.59873
+      }
+    },
+    {
+      "titulo": "PERSONAL DE LIMPIEZA O LIMPIADORES EN GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>SE NECESITA CUBRIR UN PUESTO DE LIMPIADORA EN RESIDENCIA DE ANCIANOS EN BEMBIBRE SE OFRECE CONTRATO TEMPORAL A JORNADA COMPLETA DE INTERINIDAD PARA CUBRIR INCAPACIDAD LABORAL PERSONAS INTERESADAS CONTACTAR CON LA OFICINA DE EMPLEO DE BEMBIBRE ( 987511461) EN HORARIO DE 9:00 A 14:00 HORAS INDICANDO OFERTA Nº 24444</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399260\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297775135",
+      "localidad_asset0": "Bembibre",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703073213",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703073213/Empleo",
+      "geografico": {
+        "lon": -6.4186482,
+        "lat": 42.617176
+      }
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Contrato temporal, jornada parcial en Fundación de la tercera edad Virgen de la Guía , en Quintanar de la Sierra. Enviar CV a residenciaquintanar@yahoo.es</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399397\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297602623",
+      "localidad_asset0": "Quintanar de la Sierra",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703561882",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703561882/Empleo",
+      "geografico": {
+        "lon": -3.038318,
+        "lat": 41.982834
+      }
+    },
+    {
+      "titulo": "ENFERMEROS DE CUIDADOS GENERALES",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399063\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297562001",
+      "localidad_asset0": "Miranda de Ebro",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703398789",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703398789/Empleo",
+      "geografico": {
+        "lon": -2.9675572,
+        "lat": 42.679066
+      }
+    },
+    {
+      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Oferta de Empleo de FISIOTERAPEUTA para Residencia de Mayores en la localidad de Villarcayo (Burgos). Necesaria Titulación y experiencia. Se ofrece Contrato temporal a Jornada parcial a convenir, 20 horas/semana de lunes a viernes.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399336\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297735539",
+      "localidad_asset0": "Villarcayo de Merindad de Castilla La Vieja",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703359949",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359949/Empleo",
+      "geografico": {
+        "lon": -3.573877,
+        "lat": 42.939262
       }
     },
     {
@@ -15508,44 +15752,6 @@
       "geografico": {
         "lon": -5.628399,
         "lat": 42.801434
-      }
-    },
-    {
-      "titulo": "MÉDICOS, MEDICINA GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-09-10",
-      "descripcion": "<p>N.º OFERTA 19260 DOS PUESTOS DE MÉDICO para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa y turnos rotativos. PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394076\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297794667",
-      "localidad_asset0": "Cacabelos",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285677885836",
-      "actualizacionmetadatos": "2026-09-10",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677885836/Empleo",
-      "geografico": {
-        "lon": -6.725914,
-        "lat": 42.598667
-      }
-    },
-    {
-      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-09-10",
-      "descripcion": "<p>N.º OFERTA 19259 DOS PUESTOS DE FISIOTERAPEUTA para Residencia de personas mayores en Cacabelos. REQUISTOS: contar con titulación de diplomatura o grado en fisioterapia. CONDICIONES: Contrato Indefinido a jornada completa PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394075\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297794667",
-      "localidad_asset0": "Cacabelos",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285677885938",
-      "actualizacionmetadatos": "2026-09-10",
-      "enlace_al_contenido": "https://datosabiertos.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677885938/Empleo",
-      "geografico": {
-        "lon": -6.725914,
-        "lat": 42.598667
       }
     },
     {
@@ -20756,6 +20962,41 @@
       "geografico": null
     },
     {
+      "titulo": "Comercial",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Se necesita comercial para empresa de cocinas y baños en León. Se valorará conocimientos de programas de diseño.</p> <p>Interesados enviar CV a: empleocomercialeón@gmail.com</p> Oferta publicada en El Diario de León.",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Internet / Prensa",
+      "localidad_asset": null,
+      "localidad_asset0": null,
+      "localidad_asset2": null,
+      "documentos_asociados": null,
+      "identificador": "1285702604103",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702604103/Empleo",
+      "geografico": null
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "León",
+      "fecha_publicacion": "2026-11-30",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399247\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297888504",
+      "localidad_asset0": "Ponferrada",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285702964309",
+      "actualizacionmetadatos": "2026-11-30",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964309/Empleo",
+      "geografico": {
+        "lon": -6.598259,
+        "lat": 42.549995
+      }
+    },
+    {
       "titulo": "ORIENTADORES ESCOLARES",
       "provincia": "León",
       "fecha_publicacion": "2026-11-30",
@@ -20794,41 +21035,22 @@
       }
     },
     {
-      "titulo": "PERSONAL DE LIMPIEZA O LIMPIADORES EN GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399260\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297775135",
-      "localidad_asset0": "Bembibre",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285703073213",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703073213/Empleo",
-      "geografico": {
-        "lon": -6.4186482,
-        "lat": 42.617176
-      }
-    },
-    {
-      "titulo": "CAMAREROS, EN GENERAL",
+      "titulo": "COCINEROS, EN GENERAL",
       "provincia": "Zamora",
       "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>CAMARERO/A para empresa de Zamora. FUNCIONES Y TAREAS A DESEMPEÑAR: * Recibir y atender a los clientes, tomar y servir comandas de comida y bebida, gestionar cobros y mantener el orden y la limpieza de su zona de trabajo. REQUISITOS DEL PUESTO: * Se valorará experiencia. CONDICIONES LABORALES: * Contrato indefinido. Jornada parcial de 20 horas semanales los viernes, sábados y domingos. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24478.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399294\">Oficina Virtual</a></p>",
+      "descripcion": "<p>COCINERO/A para Peñausente (Zamora). FUNCIONES Y TAREAS A DESEMPEÑAR: * Cocinero de cocina peruana. REQUISITOS DEL PUESTO: * Titulación de Cocina y permiso de circulación. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24477.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399293\">Oficina Virtual</a></p>",
       "provincia_alternativa": null,
       "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469491795",
-      "localidad_asset0": "Zamora",
+      "localidad_asset": "1179469406980",
+      "localidad_asset0": "Peñausende",
       "localidad_asset2": 49,
       "documentos_asociados": null,
-      "identificador": "1285702962821",
+      "identificador": "1285702962793",
       "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702962821/Empleo",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702962793/Empleo",
       "geografico": {
-        "lon": -5.745313,
-        "lat": 41.507324
+        "lon": -5.865721,
+        "lat": 41.285816
       }
     },
     {
@@ -20848,79 +21070,6 @@
       "geografico": {
         "lon": -6.51315,
         "lat": 42.69927
-      }
-    },
-    {
-      "titulo": "TAXISTAS",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>? Funciones y tareas a desempeñar: - Conductor de taxi servicios de transporte regular escolar a institutos y colegios ? Requisitos del puesto: - Permiso de conducir tipo B ? Condiciones laborales: -Contrato indefinido de 30 horas/semanales, en horario de 7:00 a 10:00 y de 13:00 a 16:00 horas. ? Para más información y solicitudes: Oferta Nº 24470 para CAMARZANA DE TERA (Zamora). Los interesados/as podrán recibir más información llamando por teléfono a la oficina de empleo 980 631689 en horario de 09:00 a 14:00 horas (sección de ofertas).</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399286\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469346380",
-      "localidad_asset0": "Camarzana de Tera",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285702731770",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702731770/Empleo",
-      "geografico": {
-        "lon": -6.0268965,
-        "lat": 41.99561
-      }
-    },
-    {
-      "titulo": "Comercial",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Se necesita comercial para empresa de cocinas y baños en León. Se valorará conocimientos de programas de diseño.</p> <p>Interesados enviar CV a: empleocomercialeón@gmail.com</p> Oferta publicada en El Diario de León.",
-      "provincia_alternativa": null,
-      "fuente_contenido": "Internet / Prensa",
-      "localidad_asset": null,
-      "localidad_asset0": null,
-      "localidad_asset2": null,
-      "documentos_asociados": null,
-      "identificador": "1285702604103",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702604103/Empleo",
-      "geografico": null
-    },
-    {
-      "titulo": "MÉDICOS, MEDICINA GENERAL",
-      "provincia": "León",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399247\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179297888504",
-      "localidad_asset0": "Ponferrada",
-      "localidad_asset2": 24,
-      "documentos_asociados": null,
-      "identificador": "1285702964309",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702964309/Empleo",
-      "geografico": {
-        "lon": -6.598259,
-        "lat": 42.549995
-      }
-    },
-    {
-      "titulo": "COCINEROS, EN GENERAL",
-      "provincia": "Zamora",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>COCINERO/A para Peñausente (Zamora). FUNCIONES Y TAREAS A DESEMPEÑAR: * Cocinero de cocina peruana. REQUISITOS DEL PUESTO: * Titulación de Cocina y permiso de circulación. CONDICIONES LABORALES: * Contrato indefinido. Jornada completa. NÚMERO DE PUESTOS: 1 PARA MÁS INFORMACIÓN Y SOLICITUDES: Los interesados/as deben enviar su CV a (ecyldoctorfleming.ofertas@jcyl.es) indicando en el asunto el Número de la oferta de empleo 24477.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399293\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179469406980",
-      "localidad_asset0": "Peñausende",
-      "localidad_asset2": 49,
-      "documentos_asociados": null,
-      "identificador": "1285702962793",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285702962793/Empleo",
-      "geografico": {
-        "lon": -5.865721,
-        "lat": 41.285816
       }
     },
     {
@@ -20962,25 +21111,6 @@
       }
     },
     {
-      "titulo": "CONDUCTORES-OPERADORES DE EXCAVADORA (MOVIMIENTO DE TIERRAS)",
-      "provincia": "Salamanca",
-      "fecha_publicacion": "2026-11-30",
-      "descripcion": "<p>Funciones y tareas a desempeñar: -Conducir toda clase vehículos y manejar máquinas más comunes de construcción con un rendimiento y eficacia adecuados. Nivel formativo:  -Título de Bachiller o equivalente. -Permiso de conducir: C+E Condiciones del puesto: -35 horas semanales -Contrato de sustitución (410) -Salario: Según convenio Llamar por Teléfono: -923296021</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399268\">Oficina Virtual</a></p>",
-      "provincia_alternativa": null,
-      "fuente_contenido": "ECYL",
-      "localidad_asset": "1179298231776",
-      "localidad_asset0": "Ciudad Rodrigo",
-      "localidad_asset2": 37,
-      "documentos_asociados": null,
-      "identificador": "1285703033926",
-      "actualizacionmetadatos": "2026-11-30",
-      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703033926/Empleo",
-      "geografico": {
-        "lon": -6.531306,
-        "lat": 40.602055
-      }
-    },
-    {
       "titulo": "AGENTES COMERCIALES",
       "provincia": "León",
       "fecha_publicacion": "2026-11-30",
@@ -20997,6 +21127,253 @@
       "geografico": {
         "lon": -5.5670958,
         "lat": 42.59873
+      }
+    },
+    {
+      "titulo": "PROFESORES TÉCNICOS DE FORMACIÓN PROFESIONAL (FABRICACIÓN MECÁNICA)",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>PROFESOR DE ENSEÑANZA SECUNDARIA EN LA ESPECIALIDAD DE ORGANIZACIÓN Y PROYECTOS DE FABRICACIÓN MECÁNICA. - Centro: I.E.S. GUARDO. - Jornada: COMPLETA. - Motivo: PERMISO PATERNIDAD. - Fecha Fin: 29/12/2026.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399290\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298084384",
+      "localidad_asset0": "Guardo",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703201571",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703201571/Empleo",
+      "geografico": {
+        "lon": -4.8474772491,
+        "lat": 42.7899222689
+      }
+    },
+    {
+      "titulo": "Letrado/a-Asesor/a Jurídico/a para Diputación de Ávila (Ávila)",
+      "provincia": "Ávila",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p><strong>Convoca: </strong>Diputación de Ávila</p> <p><strong>Cuerpo: </strong>LETRADO/A-ASESOR/A JURÍDICO/A</p> <p><strong>Plazas: </strong>1+Bolsa</p> <p><strong>Acceso:</strong> Oposición</p> <p><strong>Titulación: </strong>Grado en Derecho y máster de acceso a la abogacía o título equivalente</p> <p><strong>Plazo: </strong>31 de diciembre 2026 (dato meramente informativo, consulte convocatoria para mayor seguridad)</p><p><strong>Información obtenida de: </strong>Empleo público. BOCYL 30/04/2026; BOE 30/11/2026</p><p><strong>Enlaces relacionados:</strong><ul><li><a href=\"https://www.boe.es/boe/dias/2026/11/30/pdfs/BOE-A-2026-25151.pdf\" target=\"_blank\">Consulte plazo en BOE 30/11/2026</a></li><li><a href=\"https://bocyl.jcyl.es/boletines/2026/04/30/pdf/BOCYL-D-30042026-81-41.pdf\" target=\"_blank\">Consulte bases en BOCYL 30/04/2026</a></li></ul></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "Organismo oficial",
+      "localidad_asset": "1179297192481",
+      "localidad_asset0": "Ávila",
+      "localidad_asset2": 5,
+      "documentos_asociados": null,
+      "identificador": "1285703294451",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703294451/Empleo",
+      "geografico": {
+        "lon": -4.6812086,
+        "lat": 40.656685
+      }
+    },
+    {
+      "titulo": "GOBERNANTES (HOSTELERÍA)",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Oferta 24550 de supervisor/gogernante para residencia de mayores en La Robla Contrato indefinido, jornada completa Se requiere un minimo de experiencia de 6 meses y alguna de las siguientes titulaciones: Titulación Universitaria, Formación Profesional, y/o CP preferentemente vinculada al ámbito social como Trabajo Social, Técnico en Cuidados Auxiliares de Enfermería, CP Atención Sociosanitaria a Personas Dependientes en Instituciones Sociales y/o similares Interesadas/os ponerse en contacto con la oficina de empleo Serna. Tf.987215200</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399366\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297920221",
+      "localidad_asset0": "Robla (La)",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703398113",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703398113/Empleo",
+      "geografico": {
+        "lon": -5.628399,
+        "lat": 42.801434
+      }
+    },
+    {
+      "titulo": "AUXILIARES DE ENFERMERÍA DE GERIATRÍA",
+      "provincia": "León",
+      "fecha_publicacion": "2026-09-10",
+      "descripcion": "<p>N.º OFERTA 19264 CINCO PUESTOS DE AUXILIAR DE ENFERMERIA para Residencia de personas mayores en CACABELOS. CONDICIONES: Contrato Indefinido a jornada completa, turno rotativo. PERSONAS INTERESADAS CONTACTAR O.E DE PONFERRADA TEFL.: 987 410 859 EXT-2 DE 09:0 A 14:0H</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=394080\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297794667",
+      "localidad_asset0": "Cacabelos",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285677884992",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285677884992/Empleo",
+      "geografico": {
+        "lon": -6.725914,
+        "lat": 42.598667
+      }
+    },
+    {
+      "titulo": "DEPENDIENTES DE ESTANCO",
+      "provincia": "Soria",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>SE OFRECE TRABAJO COMO DEPENDIENTE-A DE ESTANCO EN SORIA CAPITAL CONTRATO INDEFINIDO CON JORNADA COMPLETA HORARIO: MAÑANA Y TARDE INTERESADOS ACUDIR A CALLE GARCIA SOLIER, 36 - BAJO, EN HORARIO COMERCIAL PARA SELECCION.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399389\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469197687",
+      "localidad_asset0": "Soria",
+      "localidad_asset2": 42,
+      "documentos_asociados": null,
+      "identificador": "1285703507527",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703507527/Empleo",
+      "geografico": {
+        "lon": -2.463772,
+        "lat": 41.76443
+      }
+    },
+    {
+      "titulo": "ALBAÑILES",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Trabajos de albañileria en una empresa pequeña, reformas en viviendas y comunidades. Se ofrece: contrato indefinido a jornada completa. Requiere: Experiencia minima acreditable de 1 año en el puesto y carnet de conducir.</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399403\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298103860",
+      "localidad_asset0": "Palencia",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703561443",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703561443/Empleo",
+      "geografico": {
+        "lon": -4.532032,
+        "lat": 42.01112
+      }
+    },
+    {
+      "titulo": "ALBAÑILES",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399351\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297860755",
+      "localidad_asset0": "León",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703359442",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359442/Empleo",
+      "geografico": {
+        "lon": -5.5670958,
+        "lat": 42.59873
+      }
+    },
+    {
+      "titulo": "CONDUCTORES DE CAMIÓN, EN GENERAL",
+      "provincia": "Palencia",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399372\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179298103860",
+      "localidad_asset0": "Palencia",
+      "localidad_asset2": 34,
+      "documentos_asociados": null,
+      "identificador": "1285703508044",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703508044/Empleo",
+      "geografico": {
+        "lon": -4.532032,
+        "lat": 42.01112
+      }
+    },
+    {
+      "titulo": "MÉDICOS, MEDICINA GENERAL",
+      "provincia": "Valladolid",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Interesados ponerse en contacto con la Oficina Empleo Tordesillas 983 770 471</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399396\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179469304512",
+      "localidad_asset0": "Tordesillas",
+      "localidad_asset2": 47,
+      "documentos_asociados": null,
+      "identificador": "1285703578854",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703578854/Empleo",
+      "geografico": {
+        "lon": -5.0005372557,
+        "lat": 41.5009043718
+      }
+    },
+    {
+      "titulo": "FISIOTERAPEUTAS, EN GENERAL",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Contrato temporal, parcial en Fundación de la tercera Edad Virgen de la Guía, en Quintanar de la Sierra. Enviar CV a residenciaquintanar@yahoo.es</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=399393\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297602623",
+      "localidad_asset0": "Quintanar de la Sierra",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703562175",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703562175/Empleo",
+      "geografico": {
+        "lon": -3.038318,
+        "lat": 41.982834
+      }
+    },
+    {
+      "titulo": "TÉCNICOS DE MANTENIMIENTO DE EQUIPOS ELÉCTRICOS",
+      "provincia": "León",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Nº OFERTA 23657 Un puesto de TÉCNICO ESPECIALISTA EN MANTENIMIENTO para CUBILLOS DEL SIL. FUNCIONES: - Colaborar en la ejecución y desarrollar trabajos de mantenimiento mecánico, eléctrico, instrumentación y control en los equipos e Instalaciones ligados a proyectos investigación hidrógeno verde y almacenamiento. - Colaborar en la ejecución y desarrollar trabajos de mantenimiento correctivo, predictivo, preventivo y legal realizados en marco programas de investigación. - Apoyar en la planificación de recursos materiales para realización de trabajos de mantenimiento, mecánico, eléctrico y de instrumentación. REQUISITOS: -Grado medio o superior de formación profesional de alguna titulación perteneciente a la familia profesional de electricidad/ electrónica, o de instalación /mantenimiento. -Tener menos de 30 años, estar desempleado e inscrito en el Sistema Nacional de Garantía Juvenil. CONDICIONES: contrato de 12 meses a jornada completa. PARA MAS INFORMACION: CONTACTAR O.E PONFERRADA EN TELF 987410859_EXT2</p><p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398473\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297831508",
+      "localidad_asset0": "Cubillos del Sil",
+      "localidad_asset2": 24,
+      "documentos_asociados": null,
+      "identificador": "1285703359986",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703359986/Empleo",
+      "geografico": {
+        "lon": -6.5640883,
+        "lat": 42.623627
+      }
+    },
+    {
+      "titulo": "DELINEANTES, EN GENERAL",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398485\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297562001",
+      "localidad_asset0": "Miranda de Ebro",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703399042",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703399042/Empleo",
+      "geografico": {
+        "lon": -2.9675572,
+        "lat": 42.679066
+      }
+    },
+    {
+      "titulo": "AGENTES COMERCIALES",
+      "provincia": "Burgos",
+      "fecha_publicacion": "2026-12-01",
+      "descripcion": "<p>Para más información acuda a <a href=\"http://empleocastillayleon.jcyl.es/oficinavirtual/buscoEmpleoPub.do?srvc=ver&scope=reg&cod=398864\">Oficina Virtual</a></p>",
+      "provincia_alternativa": null,
+      "fuente_contenido": "ECYL",
+      "localidad_asset": "1179297562001",
+      "localidad_asset0": "Miranda de Ebro",
+      "localidad_asset2": 9,
+      "documentos_asociados": null,
+      "identificador": "1285703399076",
+      "actualizacionmetadatos": "2026-12-01",
+      "enlace_al_contenido": "https://empleo.jcyl.es/web/jcyl/Empleo/es/Plantilla100Detalle/1284216458054/OfertasEmpleo/1285703399076/Empleo",
+      "geografico": {
+        "lon": -2.9675572,
+        "lat": 42.679066
       }
     }
   ]
