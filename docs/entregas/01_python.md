@@ -112,7 +112,49 @@ Al combinar Feina Activa (ofertas concretas por puesto y ubicación) con ESCO (c
 
 ### Condiciones de uso
 
-**Evidencia de las condiciones de uso**:  https://datosabiertos.jcyl.es/web/es/catalogo-datos/terminos.html
+Las ofertas de empleo de ECYL proceden de un servicio público del gobierno autonómico de Castilla y León, pero en esta fase conviene verificar expresamente las condiciones y avisos legales concretos aplicables al feed o descarga utilizada (incluyendo si permiten libremente la transformación, redistribución o publicación de ficheros brutos en un repositorio público).
+
+En la capa Silver del proyecto se emplean para fines académicos y de análisis dentro del desarrollo del recomendador de ofertas según perfil profesional, conservando la trazabilidad hacia la fuente original. Si las condiciones del feed o la publicación de muestras en GitHub presentan dudas o restricciones, se priorizará el uso analítico interno del equipo, la documentación reproducible del pipeline y la publicación de agregados/resúmenes frente a la redistribución abierta de datos brutos sin confirmar.
+
+**Evidencia de las condiciones de uso**: Los datos de ECYL tienen licencia de Creative Commons como se explica en https://datosabiertos.jcyl.es/web/es/catalogo-datos/terminos.html
+
+### Protección y privacidad
+
+La fuente no contiene datos personales. Por tanto, no se trata información sensible o confidencial procedente de esta fuente, y no resulta necesario aplicar medidas de anonimización.
+
+Los ficheros originales y los datos procesados podrán compartirse en el repositorio del proyecto, respetando las condiciones de atribución de ECYL.
+
+### Frecuencia y cobertura.
+
+ECYL es una clasificación de referencia que se actualiza cada semana para reflejar cambios en el mercado laboral y en el ámbito de la educación y la formación. Las actualizaciones pueden ser:
+
+- En las actualizaciones se suelen introducir nuevas ofertas que se publiquen o se eliminan las ofertas que ya no estén disponibles. 
+
+La versión del dataset utilizada en el eda y la limpieza inicial es la que fue actualizada el 02/12/2026.
+
+Como su finalidad es proporcionar una clasificación estructurada y relativamente estable, su frecuencia de actualización es adecuada.
+
+### Granularidad y variables
+
+Después de la limpieza la fuente está contenida en un conjunto que contiene variables principales útiles para el proyecto:
+
+- titulo: Nombre de la oferta de empleo
+- provincia: Nombre de la provincia donde se va a realizar el empleo
+- descripción: Texto explicativo sobre el empleo anunciado
+- localidad_asset0: Nombre del municipio donde se realiza el trabajo
+- fecha_publicación: Fecha en la que se publicó la oferta
+
+Variables secundarios:
+
+- provincia_alternativa: Nombre de otra provincia donde se podrá realizar el empleo
+- fuente_contenido: Lugar de donde proviene la publición de la oferta de empleo
+- localidad_asset: Código de identificación del municipio donde se realiza el trabajo
+- localidad_asset2: Código de identificación de la provincia donde se encuentra la localidad
+- identificador: Código que identifica la oferta de empleo
+- actualizacionmetadatos: Fecha en la que se actualizaron los metadatos de la oferta de empleo
+- enlace_al_contenido: Dirección url de la oferta
+- geografico.lon: Coordenada geográfica de longitud donde se encuentra el trabajo
+- geografico.lat: Coordenada geográfica de latitud donde se encuentra el trabajo
 
 ## ESCO
 
