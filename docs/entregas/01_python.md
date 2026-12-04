@@ -271,13 +271,18 @@ El diagnóstico distingue entre problemas técnicos de formato/estructura que co
 
 ## Diagnóstico - ECYL
 
+El diagnóstico nos muestra que el problema principal de este dataset es que tiene datos ausentes y columnas de datos completamente vacías. A parte de algunos problemas de formato.
+
+* **Columnas vacías:** `documentos_asociados` y `geográfico` son columnas completamente vacías que se pueden eliminar ya que no aportan nada.
+* **Formato:** Las columnas `fecha_publicacion` y `actualizacionmetadatos` son columnas que contienen fechas pero estaban guardadas como formato de cadena de texto, así que las transformamos al formato `datetime`.
+* **Nulos reales:** En las columnas de `provincia_alternativa`, `localidad_asset`, `localidad_asset0`, `localidad_asset2`, `geografico.lon` y `geografico.lat` contienen valores nulos que pueden afectar al proyecto.
+
 ## Diagnóstico - ESCO
 
 * **Columnas vacías o de un solo valor:** `scopeNote` y `definition` contienen únicamente valores nulos. Por otra parte, `conceptType` y `status` presentan el mismo valor en todos los registros. Aunque estas variables no aportan información relevante, se conservarán en la capa Silver y se valorará su eliminación al generar la capa Gold.
 * **Nomenclatura y tipado:** los nombres originales de las columnas utilizan formato *camelCase*. Además, las fechas de `modifiedDate` requieren una conversión a un tipo de dato adecuado.
 * **Texto, duplicados y nulos:** se detectan espacios sobrantes en algunos campos de texto. Los URI duplicados se deben a distintas versiones de un mismo concepto, por lo que se considera más relevante conservar el registro con la fecha de modificación más reciente. Los valores ausentes de `skillType` y `reuseLevel` en cinco competencias se mantendrán identificados mediante el valor «no proporcionado», en lugar de imputar valores estimados. También se observa que `altLabels` y `hiddenLabels` contienen información del mismo tipo, aunque su combinación se reserva para la capa Gold.
 * **Relaciones entre conjuntos:** se comprueba que todas las URI utilizadas en las relaciones tienen correspondencia en los conjuntos de ocupaciones y competencias.
-
 
 # Decisiones de limpieza
 
@@ -296,7 +301,7 @@ Las transformaciones aplicadas en `notebooks/01_limpieza_faina.ipynb` responden 
 Las transformaciones aplicadas en `notebooks/01_limpieza_ecyl.ipynb` responden a los problemas diagnosticados y preservan la fidelidad de los datos en Silver:
 
 * **Eliminacion de columnas sin información:** Se eliminaron las columnas de `documentos_asociados` y `geografico` al no contener valores.
-* **Eliminación de valores nulos:** 
+* **Valores ausentes:** Los valores ausentes en las columnas `provincia_alternativa` y `localidad_asset0` se han sustituido por «Desconocida» y los valores ausentes en las columnas de `localidad_asset`, `localidad_asset2`, `geografico.lon` y `geografico.lat` se han sustituido por el valor 0.
 * **Estandarización de columnas y tipos:** Las columnas como `fecha_publicacion` y `actualizaciónmetadatos` se transforman a tipo `datetime`.
 
 ## Decisiones de limpieza - ESCO
@@ -327,8 +332,8 @@ El proceso de limpieza y validación en `notebooks/01_limpieza_faina.ipynb` gene
 El proceso detallado en `notebooks/01_limpieza_ecyl.ipynb` genera un fichero:
 - `data\silver\ECYL\ofertas_limpias.csv`
 
-* **Comparación antes y después:** las filas de los registros se mantienen igual ya que no hay ofertas duplicadas. 
-* **Problemas pendientes o reservados:** 
+* **Comparación antes y después:** las filas de los registros se mantienen igual ya que no hay ofertas duplicadas. Se han eliminado 2 columnas por completo al estar vacías pasando de 16 a 14. Se fijan los tipos finales para las fechas utilizando datetime.
+* **Problemas pendientes o reservados:** Se mantienen intactos los valores nulos reales de origen. Obtener de los títulos o la descripción datos para poder hacer la recomendación al usuario.
 
 ## Resultados - ESCO
 
