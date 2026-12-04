@@ -213,3 +213,105 @@ Este proyecto utiliza información procedente del portal de empleo **ECYL** (**P
 El fichero almacenado en `data/silver/ECYL/ofertas_limpias.csv` constituye una versión procesada y estandarizada de los datos originales mediante operaciones de limpieza, tipado y validación realizadas en este proyecto, conservando los nulos reales y sin alteraciones destructivas en Silver.
 
 Los datos originales se conservan sin modificaciones en `data/raw/ECYL/`.
+
+## Fuente Headcount Labs
+
+**Headcount Labs** es una fuente de información sobre ofertas de empleo que permite acceder a publicaciones laborales de diferentes empresas y plataformas mediante una API REST.
+
+### Obtención de los datos originales
+
+Para obtener los datos necesarios:
+
+1. Obtener una clave de acceso a la API de Headcount Labs.
+2. Configurar la variable `HEADCOUNT_API_KEY` en el fichero `.env`,
+   situado en la raíz del proyecto.
+3. Acceder al endpoint `https://api.headcountlabs.com/v1/jobs`
+   mediante peticiones HTTP GET con autenticación Bearer.
+4. Configurar el parámetro `country` con el valor `ES` para obtener
+   ofertas asociadas a España y establecer un límite de 250 registros
+   por petición.
+5. Utilizar el parámetro de paginación `next_cursor` para recuperar
+   un total de 10.000 ofertas distribuidas en 40 páginas.
+6. Guardar las respuestas originales de la API y los metadatos
+   de extracción en `data/raw/headcount/`.
+
+Los ficheros generados son:
+
+- `offers_headcount_raw.json`
+- `metadata_extraccion.json`
+
+La clave de acceso se mantiene fuera del repositorio mediante la configuración del fichero `.gitignore`.
+
+### Descripción de los conjuntos de datos
+
+#### Ofertas de empleo (`offers_headcount_silver.csv`)
+
+Cada registro representa una oferta de empleo del lote analizado. El conjunto original contiene 10.000 registros y 14 columnas, mientras que la capa Silver contiene 9.929 registros y 20 columnas.
+
+| Variable | Descripción |
+|---|---|
+| `job_id` | Identificador único de la oferta. |
+| `currentness` | Estado de actualidad de la oferta según la fuente. |
+| `stale` | Indicador booleano de posible desactualización. |
+| `company_id` | Identificador de la empresa empleadora. |
+| `employer_name` | Nombre de la empresa empleadora. |
+| `title` | Título o denominación del puesto ofertado. |
+| `description` | Descripción de las funciones, requisitos y condiciones del puesto. |
+| `work_arrangement` | Modalidad de trabajo: presencial, remoto, híbrido o desconocido. |
+| `job_first_seen_at` | Fecha en la que la oferta fue detectada por primera vez. |
+| `curated_at` | Fecha de procesamiento de la oferta por la fuente. |
+| `job_updated_at` | Fecha de última actualización registrada. |
+| `city` | Lista de ciudades españolas asociadas a la oferta. |
+| `country` | Lista de países asociados a la oferta, limitada a España (`ES`). |
+| `min_salary` | Salario mínimo indicado. |
+| `max_salary` | Salario máximo indicado. |
+| `currency` | Moneda en la que se expresa el salario. |
+| `interval` | Periodicidad salarial indicada en la fuente. |
+| `posting_url` | Lista de enlaces a las publicaciones originales. |
+| `application_url` | Lista de enlaces para solicitar la oferta. |
+| `salary_review_required` | Indicador booleano de posibles anomalías salariales. |
+
+### Proceso de limpieza y generación de los datos
+
+El proceso de obtención, exploración y limpieza se encuentra documentado en los siguientes notebooks:
+
+- `notebooks/01_eda_headcount.ipynb`
+- `notebooks/01_limpieza_headcount.ipynb`
+
+Para generar el fichero limpio:
+
+1. Colocar los ficheros JSON originales en `data/raw/headcount/`.
+2. Abrir el notebook `01_eda_headcount.ipynb` para consultar
+   el análisis exploratorio de los datos.
+3. Si los datos originales ya están disponibles, no ejecutar
+   nuevamente las celdas de descarga de la API, evitando
+   consumir innecesariamente la cuota de acceso.
+4. Abrir el notebook `01_limpieza_headcount.ipynb`.
+5. Ejecutar las celdas en orden, desde la carga de los datos
+   originales hasta la validación y exportación de resultados.
+6. El fichero procesado se guardará en
+   `data/silver/headcount/offers_headcount_silver.csv`.
+
+Durante el proceso de limpieza se realizan las siguientes transformaciones:
+
+- Extracción de información de estructuras anidadas.
+- Extracción de ubicaciones, salarios y enlaces.
+- Limpieza y normalización de campos de texto.
+- Tratamiento de valores ausentes.
+- Eliminación de 71 ofertas sin descripción.
+- Homogeneización y filtrado de ubicaciones españolas.
+- Conversión de fechas y salarios a tipos adecuados.
+- Identificación de 44 ofertas con posibles anomalías salariales.
+- Validación final de la integridad del conjunto de datos.
+
+### Atribución y trazabilidad de los datos
+
+Este proyecto utiliza información procedente de la API de **Headcount Labs** (`https://headcountlabs.com/`).
+
+El fichero almacenado en `data/silver/headcount/offers_headcount_silver.csv` constituye una versión procesada de los datos originales mediante operaciones de limpieza, transformación, tipado y validación realizadas en el marco de este proyecto.
+
+Se conservan los valores salariales originales sin imputación artificial y se identifican las posibles anomalías mediante una variable de revisión.
+
+Las columnas que contienen listas se almacenan como texto en el fichero CSV y deberán interpretarse adecuadamente durante la integración de las fuentes.
+
+Los datos originales se conservan sin modificaciones en `data/raw/headcount/`.
