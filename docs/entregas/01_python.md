@@ -6,6 +6,18 @@ Recomendador de ofertas de empleo según el perfil profesional.
 
 ## Datos necesarios - Headcount Labs 
 
+Para el recomendador de ofertas de empleo según el perfil profesional, **Headcount Labs** aporta un conjunto de ofertas de empleo procedentes de diferentes portales y empresas, con cobertura a nivel nacional.
+
+* **Información obtenida:** muestra original de `10.000` ofertas de empleo con `14` columnas. Tras el proceso de limpieza, se obtienen `9.929` ofertas con `20` columnas en la capa Silver. El conjunto contiene información sobre el puesto, descripción, empresa, ubicación, modalidad de trabajo, salarios, fechas y enlaces a las publicaciones originales.
+* **Relación con el uso previsto:** las variables `title` y `description` permiten identificar las funciones, requisitos y competencias asociadas al puesto. Las variables `city`, `country`, `work_arrangement`, `min_salary` y `max_salary` permiten filtrar y priorizar las ofertas según las preferencias del usuario.
+* **Datos o pasos aún pendientes:** vincular las ofertas con las ocupaciones y competencias de ESCO, extraer información sobre experiencia, formación y requisitos profesionales a partir de las descripciones e integrar los datos con las demás fuentes del proyecto en la capa Gold.
+
+**Evidencias y código de Headcount Labs:**
+
+* Notebook de EDA: `notebooks/01_eda_headcount.ipynb`
+* Notebook de limpieza: `notebooks/01_limpieza_headcount.ipynb`
+* Salida en capa Silver: `data/silver/headcount/offers_headcount_silver.csv` (generada localmente, pendiente de publicación en el repositorio).
+
 ## Datos necesarios - Feina Activa
 
 Para el recomendador de ofertas de empleo según el perfil profesional, **Feina Activa** aporta el catálogo de vacantes reales sobre el que contrastar perfiles, puestos y condiciones del mercado laboral.
@@ -46,6 +58,71 @@ Para el recomendador de ofertas de empleo según el perfil profesional, **Feina 
 # Fichas de fuentes
 
 ## Headcount Labs
+
+### Origen y acceso.
+
+**Proveedor y responsable:** Headcount Labs es una plataforma gestionada por Headcountlabs LLC que recopila, estructura y normaliza ofertas de empleo procedentes de diferentes fuentes públicas.
+
+**Enlace de acceso:** https://headcountlabs.com/
+
+**Método de obtención:** extracción mediante la API REST de Headcount Labs, utilizando el endpoint `https://api.headcountlabs.com/v1/jobs`. Se ha obtenido una muestra de `10.000` ofertas correspondientes a España mediante `40` peticiones paginadas de `250` registros.
+
+**Pasos y requisitos de acceso:** se requiere el registro en la plataforma y la generación de una clave API para realizar las peticiones. El plan utilizado permite acceder gratuitamente a un máximo de `100.000` registros mensuales. La clave se almacena en un archivo `.env`, excluido del control de versiones mediante `.gitignore`. Las respuestas originales se almacenan en formato JSON en `data/raw/headcount/`, junto con los metadatos de extracción.
+
+### Condiciones de uso.
+
+La base de datos de Headcount Labs se encuentra bajo la licencia Open Database License (ODbL) 1.0, mientras que los valores propios generados por la plataforma están sujetos a la Database Contents License (DbCL) 1.0.
+
+Estas licencias permiten copiar, adaptar y utilizar los datos, incluso con fines comerciales. Para su publicación se requiere reconocer la fuente y distribuir las bases de datos derivadas bajo la licencia ODbL.
+
+No obstante, las descripciones originales de las ofertas, los nombres y logotipos de las empresas y los posibles datos personales de terceros no están cubiertos por estas licencias.
+
+Por este motivo, en esta fase se publican los notebooks, los resultados estadísticos y la documentación del proceso, manteniendo los ficheros Raw y Silver en local hasta aclarar las condiciones de redistribución de dichos contenidos.
+
+**Evidencia de las condiciones de uso:**
+
+- https://headcountlabs.com/license/
+- https://headcountlabs.com/terms/#t10
+- https://opendatacommons.org/licenses/odbl/1-0/
+- https://opendatacommons.org/licenses/dbcl/1-0/
+
+**Atribución de la fuente:**
+
+Job data: Headcount Labs (https://headcountlabs.com), ODbL 1.0. Job descriptions belong to their employers. Location data © OpenStreetMap contributors and Overture Maps.
+
+### Protección y privacidad.
+
+El conjunto de datos está orientado a ofertas de empleo y no a información personal de candidatos. Sin embargo, las descripciones originales pueden contener nombres, correos electrónicos o teléfonos de contacto de reclutadores.
+
+Como medidas preventivas, se excluyen las credenciales de acceso del repositorio y se mantiene el conjunto completo de datos en local. Antes de su publicación se deberá revisar la posible presencia de datos personales y las condiciones aplicables a su redistribución.
+
+### Frecuencia y cobertura.
+
+Headcount Labs recopila y actualiza ofertas de empleo procedentes de diferentes fuentes. La API permite obtener ofertas y consultar cambios en los registros, lo que facilita futuras actualizaciones del conjunto de datos.
+
+La muestra utilizada en el proyecto se ha limitado a España mediante el filtro de país `ES`. Las fechas de primera detección de las ofertas analizadas comprenden desde el `07/09/2026` hasta el `21/11/2026`.
+
+Cada extracción representa una fotografía temporal de las ofertas disponibles, por lo que su vigencia puede variar con el tiempo.
+
+### Granularidad y variables.
+
+Cada fila representa una oferta de empleo individual. El conjunto original contiene `10.000` registros y `14` columnas, mientras que la capa Silver contiene `9.929` registros y `20` columnas.
+
+Entre sus variables se encuentran:
+
+- `job_id` y `company_id`: identificadores de la oferta y de la empresa.
+- `employer_name`: nombre de la empresa empleadora.
+- `title` y `description`: título y descripción de la oferta.
+- `city` y `country`: ubicación geográfica.
+- `work_arrangement`: modalidad de trabajo.
+- `min_salary` y `max_salary`: límites salariales.
+- `currency` e `interval`: moneda y periodicidad del salario.
+- `job_first_seen_at`, `curated_at` y `job_updated_at`: fechas asociadas a la detección, procesamiento y actualización de la oferta.
+- `posting_url` y `application_url`: enlaces a la publicación y a la solicitud de empleo.
+- `currentness` y `stale`: indicadores de vigencia proporcionados por la fuente.
+- `salary_review_required`: indicador generado durante la limpieza para identificar valores salariales que requieren revisión.
+
+La vinculación de las ofertas con las ocupaciones y competencias normalizadas de ESCO se realizará en fases posteriores del proyecto.
 
 ## Feina Activa
 
@@ -235,6 +312,15 @@ Las URI permiten relacionar los tres conjuntos de datos y mantener la integridad
 
 ## EDA - Headcount Labs
 
+Se ha realizado un análisis exploratorio del conjunto de datos obtenido mediante la API de Headcount Labs, compuesto por `10.000` ofertas de empleo y `14` columnas originales. No se detectaron identificadores de ofertas duplicados.
+
+* **Cobertura y valores ausentes:** se identificaron valores ausentes en `work_arrangement` (`7.094`), `company_id` (`76`), `description` (`71`) y `employer_name` (`53`). Respecto a la información salarial, únicamente `2.099` ofertas (`20,99 %`) contienen algún importe salarial, mientras que las `7.901` restantes (`79,01 %`) no disponen de esta información.
+* **Formatos, rangos y tipos:** se detectaron estructuras anidadas en formato JSON, especialmente en `locations`, `postings` y `normalized`, así como campos de texto con saltos de línea y espacios adicionales. También se identificaron salarios expresados en diferentes monedas y periodicidades, sin detectar importes no positivos ni rangos salariales invertidos.
+* **Distribución geográfica y modalidad de trabajo:** se analizaron las ubicaciones de las ofertas, observando una mayor concentración en Madrid y Barcelona. Respecto a la modalidad de trabajo, se identificaron `1.231` ofertas remotas, `873` híbridas y `802` presenciales.
+* **Cobertura temporal:** las fechas de primera detección de las ofertas comprenden desde el `07/09/2026` hasta el `21/11/2026`, sin detectar fechas inválidas en los campos temporales analizados.
+
+El análisis completo, junto con las tablas y visualizaciones obtenidas, se encuentra documentado en `notebooks/01_eda_headcount.ipynb`.
+
 ## EDA - Feina Activa
 
 Se ha explorado el conjunto de datos de ofertas de empleo de Feina Activa cargado desde el origen hacia la capa Silver, compuesto por `4.890` registros (`0` IDs duplicados y `0` filas duplicadas exactas) y fechas registradas entre `2026-08-21` y `2026-11-19`.
@@ -260,6 +346,14 @@ Se ha analizado la clasificación ESCO descargada en formato CSV, trabajando con
 # Diagnóstico
 
 ## Diagnóstico - Headcount Labs
+
+El diagnóstico distingue entre problemas relacionados con la estructura y el formato de los datos y valores ausentes propios de la fuente, que no deben sustituirse por información artificial.
+
+* **Estructuras anidadas:** las columnas `locations`, `postings` y `normalized` contienen estructuras JSON que dificultan el tratamiento directo de la información. Es necesario extraer las variables relevantes para facilitar su análisis e integración con las demás fuentes.
+* **Valores ausentes:** se detecta una elevada ausencia de información salarial (`79,01 %`) y de modalidad de trabajo (`70,94 %`). También se identifican `71` ofertas sin descripción, siendo este campo fundamental para el sistema de recomendación.
+* **Formatos y tipado:** los campos de texto presentan saltos de línea y espacios adicionales. Las fechas y los importes salariales requieren una conversión a tipos de datos adecuados. También se observan diferencias en la escritura de los nombres de las ciudades.
+* **Consistencia geográfica:** algunas ofertas incluyen simultáneamente ubicaciones españolas y extranjeras, por lo que es necesario delimitar la información geográfica al ámbito nacional del proyecto.
+* **Variabilidad salarial:** los salarios se expresan en diferentes monedas y periodicidades. Además, se identifican importes salariales extremos que requieren revisión, aunque no pueden considerarse incorrectos únicamente por su magnitud.
 
 ## Diagnóstico - Feina Activa
 
@@ -287,6 +381,20 @@ El diagnóstico nos muestra que el problema principal de este dataset es que tie
 # Decisiones de limpieza
 
 ## Decisiones de limpieza - Headcount Labs
+
+Las transformaciones aplicadas en `notebooks/01_limpieza_headcount.ipynb` responden a los problemas identificados durante el análisis exploratorio y buscan preservar la información original en la capa Silver:
+
+* **Transformación de estructuras anidadas:** se extrae la información relevante de `locations` y `postings` en columnas independientes, facilitando su tratamiento posterior. Se eliminan estas estructuras originales de Silver junto con `normalized`, cuyos metadatos no se utilizan en esta fase. Toda la información original se conserva en Raw.
+* **Eliminación de registros:** se eliminan únicamente las `71` ofertas que no contienen descripción, al considerarse este campo fundamental para identificar las funciones, requisitos y competencias del puesto.
+* **Tratamiento de valores ausentes:** se sustituyen los valores ausentes de `employer_name` y `work_arrangement` por `unknown`. Los valores ausentes de salarios, ubicaciones y otros campos se mantienen sin realizar imputaciones artificiales.
+* **Limpieza de textos:** se eliminan los saltos de línea y espacios sobrantes, conservando el contenido y el idioma original de las ofertas.
+* **Normalización geográfica:** se unifica el formato de los nombres de las ciudades, se eliminan ubicaciones repetidas dentro de cada oferta y se conservan únicamente las ubicaciones correspondientes a España.
+* **Estandarización de tipos:** se convierten las fechas a formato `datetime` con zona horaria UTC y los importes salariales a tipos numéricos.
+* **Validación salarial:** se conservan los importes salariales extremos al no disponer de evidencia suficiente para considerarlos incorrectos. Se incorpora la variable `salary_review_required` para identificar los `44` registros que requieren una revisión posterior.
+
+Como resultado de estas transformaciones, se pasa de `14` a `20` columnas mediante la eliminación de tres estructuras originales, la extracción de ocho variables independientes y la incorporación de un indicador de revisión salarial.
+
+La normalización de salarios entre monedas y periodicidades, la extracción de competencias y requisitos profesionales y la vinculación con ESCO se reservan para la capa Gold.
 
 ## Decisiones de limpieza - Feina Activa
 
@@ -319,6 +427,11 @@ La eliminación de competencias sin relaciones y la combinación de `altLabels` 
 # Resultados
 
 ## Resultados - Headcount Labs
+El proceso de limpieza y validación realizado en `notebooks/01_limpieza_headcount.ipynb` genera el fichero `data/silver/headcount/offers_headcount_silver.csv`, compuesto por `9.929` ofertas de empleo y `20` columnas.
+
+* **Comparación antes y después:** se pasa de `10.000` a `9.929` registros como consecuencia de eliminar las `71` ofertas sin descripción (`0,71 %` del conjunto original). El número de columnas aumenta de `14` a `20` debido a la transformación de las estructuras anidadas y la incorporación del indicador de revisión salarial. Se normalizan los textos, las ubicaciones geográficas y los tipos de datos.
+* **Validación final:** no se detectan identificadores duplicados, columnas duplicadas, ofertas sin título o descripción ni fechas inválidas. Todas las ofertas conservan España como país de referencia.
+* **Problemas pendientes o reservados:** se mantienen los valores ausentes de salarios y ciudades, así como los `44` registros identificados mediante `salary_review_required`. La normalización salarial, la extracción de requisitos profesionales y la vinculación con ESCO se abordarán en fases posteriores del proyecto.
 
 ## Resultados - Feina Activa
 
@@ -349,6 +462,11 @@ El proceso detallado en `notebooks/01_limpieza_esco.ipynb` genera tres ficheros:
 # Conclusiones
 
 ## Conclusiones - Headcount Labs
+
+Los datos de Headcount Labs en la capa Silver resultan útiles para el recomendador de ofertas de empleo según el perfil profesional, ya que proporcionan una muestra de `9.929` ofertas con cobertura nacional e información sobre los puestos, empresas, ubicaciones, modalidades de trabajo y condiciones salariales.
+
+* **Información que falta y limitaciones:** las ofertas no disponen de una clasificación normalizada de ocupaciones y competencias según ESCO, ni de campos independientes de formación, experiencia y requisitos profesionales. También existe una elevada ausencia de información salarial y de modalidad de trabajo, así como diferencias en las monedas y periodicidades de los salarios. Estas limitaciones deberán tenerse en cuenta durante el desarrollo del recomendador.
+* **Viabilidad y ajustes:** el conjunto de datos resulta viable para continuar con las siguientes fases del proyecto. Será necesario integrar las ofertas con las demás fuentes, vincularlas con la clasificación ESCO, extraer competencias y requisitos profesionales a partir de las descripciones y realizar las transformaciones correspondientes a la capa Gold. Asimismo, se deberán revisar las condiciones de redistribución de los contenidos antes de publicar los ficheros de datos en el repositorio.
 
 ## Conclusiones - Feina Activa
 
