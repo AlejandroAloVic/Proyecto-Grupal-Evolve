@@ -1,0 +1,16 @@
+{
+  "source": "Headcount Labs",
+  "url": "https://api.headcountlabs.com/v1/jobs",
+  "extraction_date_utc": "2026-12-17T13:47:59.869064+00:00",
+  "status_code": 200,
+  "content_type": "application/json; charset=utf-8",
+  "size_bytes": 63226724,
+  "parameters": {
+    "country": "ES",
+    "limit": 250
+  },
+  "requested_records": 10000,
+  "downloaded_records": 10000,
+  "pages": 40,
+  "saved_file": "C:\\Users\\se_sa\\Desktop\\EvolveMaster\\Data Science\\Producto_Evolve\\Proyecto-Grupal-Evolve\\data\\raw\\headcount\\offers_headcount_raw.json"
+}

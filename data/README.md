@@ -315,3 +315,29 @@ Se conservan los valores salariales originales sin imputación artificial y se i
 Las columnas que contienen listas se almacenan como texto en el fichero CSV y deberán interpretarse adecuadamente durante la integración de las fuentes.
 
 Los datos originales se conservan sin modificaciones en `data/raw/headcount/`.
+
+---
+
+## Estado actual en SQLite y capa Gold (Actividad 2)
+
+### Origen de los ficheros Silver utilizados
+Aunque en este repositorio se documentan varias fuentes exploradas en la actividad anterior, la base de datos actual se alimenta de los siguientes conjuntos limpios en `data/silver/`:
+* **ESCO (`data/silver/esco/`):** `occupations_es_silver.csv`, `skills_es_silver.csv` y `occupation_skill_relations_es_silver.csv`.
+* **Headcount Labs (`data/silver/headcount/`):** `offers_headcount_silver.csv` (seleccionado como fuente principal de ofertas por su volumen y cobertura geográfica/sectorial frente a fuentes autonómicas acotadas).
+
+### Localización de la base de datos y de las tablas Gold
+* **Base de datos SQLite:** `data/proyecto_empleo.db`.
+* **Tablas Gold:** Al tratarse de una base de datos SQLite, las tablas materializadas (y vistas, si las hubiera) de la capa Gold residen **dentro del propio fichero `data/proyecto_empleo.db`**, no en ficheros o carpetas separadas en disco. *(El compañero responsable de Gold completará aquí los nombres definitivos de las tablas/vistas Gold generadas).*
+
+### Acceso y reconstrucción desde cero
+* **Acceso:** Se conecta directamente a `data/proyecto_empleo.db` mediante cualquier cliente SQLite (como DBeaver, TablePlus, DB Browser for SQLite) o desde Python (`sqlite3`).
+* **Cómo recrear la base y la capa Gold:** Aunque `data/proyecto_empleo.db` esté presente en el repositorio, para reconstruirla desde cero (o repetir la carga sin duplicados gracias a las comprobaciones y `INSERT OR IGNORE`):
+  1. Asegurar la creación del esquema de tablas en `data/proyecto_empleo.db` con `PRAGMA foreign_keys = ON`.
+  2. Ejecutar `src/cargar_silver.py` desde el entorno virtual del proyecto para cargar los datos Silver y normalizar ubicaciones y cruce inicial de habilidades.
+  3. Ejecutar los scripts SQL de generación y validación de la capa Gold (a completar/referenciar con las rutas finales en `sql/` cuando estén listas).
+
+### Dependencias y ejecución de `src/cargar_silver.py`
+* **Dependencias:** Definidas en `requirements.txt` (incluyendo `pandas` para la lectura y normalización de los CSV de la capa Silver), además de módulos de la librería estándar de Python (`sqlite3`, `pathlib`, `ast`, `re`, `unicodedata`, etc.).
+* **Ejecución (desde la raíz del repositorio con el entorno virtual activado):**
+  ```bash
+  python src/cargar_silver.py
